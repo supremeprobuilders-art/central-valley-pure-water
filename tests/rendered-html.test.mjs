@@ -178,6 +178,28 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
   assert.match(sacramentoHtml, /City of Sacramento Water Purveyor Map/i);
   assert.match(sacramentoHtml, /dateModified[^}]+2026-09-04/i);
   assert.doesNotMatch(sacramentoHtml, /Free Modesto Water Report/i);
+
+  const elkGroveResponse = await worker.fetch(
+    new Request("http://localhost/areas/elk-grove", { headers: { accept: "text/html" } }),
+    { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+    { waitUntil() {}, passThroughOnException() {} },
+  );
+  const elkGroveHtml = await elkGroveResponse.text();
+  assert.match(elkGroveHtml, /Free Elk Grove Water Report &amp; Installed System Prices/i);
+  assert.match(elkGroveHtml, /Start with the provider—Elk Grove does not have one citywide report/i);
+  assert.match(elkGroveHtml, /more than 20 individual water purveyors/i);
+  assert.match(elkGroveHtml, /active system CA3410008/i);
+  assert.match(elkGroveHtml, /active system CA3410029/i);
+  assert.match(elkGroveHtml, /approximately 65% surface water and 35% groundwater/i);
+  assert.match(elkGroveHtml, /55 ppm weighted surface-water average and a 44 ppm weighted groundwater average/i);
+  assert.match(elkGroveHtml, /not a laboratory test of water from your tap/i);
+  assert.match(elkGroveHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.match(elkGroveHtml, /href=["']\/water-check\?zip=95624["']/i);
+  assert.match(elkGroveHtml, /href=["']\/financing["']/i);
+  assert.match(elkGroveHtml, /Sacramento County Find My Water Company/i);
+  assert.match(elkGroveHtml, /dateModified[^}]+2026-09-10/i);
+  assert.match(elkGroveHtml, /existing Elk Grove softener loop/i);
+  assert.doesNotMatch(elkGroveHtml, /Free Modesto Water Report/i);
 });
 
 

@@ -900,101 +900,155 @@ export const areaPages: AreaPage[] = [
     slug: "elk-grove",
     city: "Elk Grove",
     county: "Sacramento County",
-    title: "Water Softener Installation & Replacement in Elk Grove",
-    eyebrow: "Elk Grove installation and replacement planning",
-    metaTitle: "Water Softener Elk Grove CA | Central Valley Pure Water",
+    title: "Free Elk Grove Water Report & Installed System Prices",
+    eyebrow: "Elk Grove water quality by ZIP code",
+    metaTitle: "Elk Grove Water Report & Installed Prices | CV Pure Water",
     metaDescription:
-      "Plan a water softener installation or replacement in Elk Grove, with whole-home filtration and kitchen RO options reviewed separately. Call for pricing.",
+      "Check the likely Elk Grove water provider, current public-report context, system path, installed prices, and financing by ZIP—free, with no signup.",
     hero:
-      "Compare a first-time installation with replacement of existing equipment, then keep softening, whole-home filtration, and kitchen drinking water tied to clear household goals.",
-    overviewTitle: "A replacement is not automatically a like-for-like installation",
+      "Enter an Elk Grove ZIP to identify the likely public-water supplier, compare the correct official report, and continue to system sizing and installed pricing before any optional contact.",
+    overviewTitle: "Start with the provider—Elk Grove does not have one citywide report",
     overview: [
-      "An Elk Grove home with an existing softener, filter, bypass, or plumbing loop may look ready for a straightforward equipment swap. Before anything is reused, the proposal should identify what is present, whether it is part of the active plumbing path, where it drains, whether power is available, and whether the location leaves practical room for operation and future service. A first-time installation follows the same review without assuming that a loop or drain already exists.",
-      "Water information also needs to match the service address. Elk Grove Water District and Sacramento County Water Agency publish separate annual water-quality resources for customers in their systems. Confirm the provider shown on the property’s bill and read that provider’s current report; if the bill names a different supplier, use that supplier’s report instead. A utility report gives system-wide context, while the home’s goals, plumbing, existing equipment, household demand, and installation conditions determine whether an in-home project makes sense.",
+      "Sacramento County’s official provider page lists more than 20 individual water purveyors countywide and provides an address lookup. Elk Grove Water District and Sacramento County Water Agency are two relevant systems, but neither provider name should be assigned from the words “Elk Grove” or from a ZIP alone. Start with the ZIP lookup, then confirm the supplier and public-water-system ID on the current bill.",
+      "California Drinking Water Watch identifies Elk Grove Water District as active system CA3410008. The District’s current publications page links its 2025 Consumer Confidence Report, published in 2026, and says the water it produces meets or exceeds state and federal standards. The District also describes a supply built around groundwater wells, treatment and storage facilities, plus purchased water from Sacramento County Water Agency. Those are system-level facts, not a single hardness reading for every Elk Grove address.",
+      "The State separately identifies SCWA - Laguna/Vineyard as active system CA3410029. Its 2025 Central and South Service Area report says the delivered supply was approximately 65% surface water and 35% groundwater. The report’s 2022–2025 hardness table lists a 55 ppm weighted surface-water average and a 44 ppm weighted groundwater average, with reported source ranges of 47–62 ppm and 9.1–160 ppm respectively. Those values apply to that SCWA report—not automatically to Elk Grove Water District or another supplier.",
+      "This free Water Report summarizes selected public records; it is not a laboratory test of water from your tap. Provider confirmation, the current official report, source blending, property plumbing and goals, household and bathroom sizing, installation conditions, existing-equipment condition, and model-specific performance still control the final recommendation.",
     ],
     highlights: [
-      "First-time and replacement paths",
-      "Existing equipment reviewed before reuse",
-      "Provider-specific report links",
-      "Service access planned up front",
+      "Provider and PWSID first",
+      "2025 public reports explained",
+      "All installed prices visible",
+      "Financing available",
     ],
     helpfulFor: [
-      "You are replacing an older softener or filter and want the existing plumbing reviewed before assuming it can be reused.",
-      "You are planning a first whole-home system and need to identify the incoming line, drainage, power, and equipment space.",
-      "You want to compare hardness treatment with a defined whole-home filtration objective.",
-      "You want kitchen reverse osmosis considered separately from the main-line project.",
+      "You are searching for an Elk Grove water report and need to know which provider’s annual report applies.",
+      "You see scale or spotting and want to compare provider-specific hardness context with a whole-home softening path.",
+      "You are replacing an older system and want the existing loop, bypass, drain, power, and clearance reviewed before reuse.",
+      "You want installed pricing and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
-        title: "Install or replace",
-        copy: "Document the current equipment, bypass, plumbing connections, drain route, shutoffs, power, and clearance. Replacement scope should not be based on the old tank footprint alone.",
+        title: "Confirm the provider",
+        copy: "Use Sacramento County’s address lookup and the current water bill to verify the supplier and PWSID. Apply CA3410008 or CA3410029 records only when that exact system serves the property.",
       },
       {
-        title: "Reuse or rebuild",
-        copy: "Existing loops and connections may be useful, but their condition, size, routing, and suitability should be reviewed before they are included in a proposal.",
+        title: "Separate the treatment goals",
+        copy: "Hardness reduction, a defined whole-home filtration objective, and dedicated kitchen drinking water are different jobs. Match each component to a stated concern without claiming universal contaminant removal.",
       },
       {
-        title: "One job or several",
-        copy: "Softening, whole-home filtration, and under-sink reverse osmosis serve different locations and goals. Compare each component’s role, installation needs, and price separately.",
+        title: "Size and inspect the property",
+        copy: "Household size, bathrooms, main-line access, drainage, power, equipment clearance, existing loops, current source information, and model-specific performance shape the final scope.",
       },
     ],
     process: [
       {
-        title: "Confirm the Elk Grove address",
-        copy: "Share the service address, provider shown on the water bill, household size, and whether this is a first installation, replacement, or addition to an existing system.",
+        title: "Enter an Elk Grove ZIP",
+        copy: "Start the free report without an account. The lookup shows a likely supplier and asks you to confirm it against the current water bill.",
       },
       {
-        title: "Photograph the current layout",
-        copy: "Capture the equipment, nearby piping, bypass and shutoffs, drain path, outlet, incoming water line, and surrounding clearance without moving or disconnecting anything.",
+        title: "Review the provider’s record",
+        copy: "See the PWSID, dated provider-specific source and hardness context where supported, and official links in plain English. Public-system records do not predict one faucet.",
       },
       {
-        title: "Define each treatment goal",
-        copy: "Separate whole-home hardness, a specific filtration objective, and kitchen drinking water so every proposed component has a clear job.",
+        title: "Size the starting system",
+        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
-        title: "Review the written scope",
-        copy: "Confirm removal, reuse, new plumbing, drainage, power assumptions, equipment placement, service access, exclusions, and current pricing before scheduling.",
+        title: "Choose the next step",
+        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
       },
     ],
     faqs: [
       {
-        question: "Can an existing Elk Grove water softener loop be reused?",
+        question: "Who provides water to my Elk Grove address?",
         answer:
-          "Possibly, but reuse should be confirmed after the loop’s condition, pipe size, routing, shutoffs, bypass arrangement, drain access, and equipment clearance are reviewed.",
+          "Elk Grove addresses can be served by different public systems. Sacramento County’s official lookup lists more than 20 purveyors countywide. Use the lookup, then confirm the supplier and PWSID on the current bill before relying on a report.",
       },
       {
-        question: "Do I need to replace a softener with the same type or size?",
+        question: "Which 2025 water-quality report applies in Elk Grove?",
         answer:
-          "Not automatically. The current household, water source, desired result, flow needs, installation conditions, and service access should be reviewed before new equipment is selected.",
+          "Elk Grove Water District customers should use the District’s 2025 Consumer Confidence Report, while SCWA - Laguna/Vineyard customers should use the Sacramento County Water Agency Central and South Service Area report. A different provider on the bill means a different report controls.",
       },
       {
-        question: "Which water-quality report applies to an Elk Grove address?",
+        question: "How hard is water reported by SCWA - Laguna/Vineyard?",
         answer:
-          "Start with the provider named on the property’s current water bill. Elk Grove Water District and Sacramento County Water Agency publish separate reports, and another provider’s report should be used if that provider appears on the bill.",
+          "Its 2025 report lists 2022–2025 weighted averages of 55 ppm for surface water and 44 ppm for groundwater, with source ranges of 47–62 ppm and 9.1–160 ppm. Those provider-specific values do not establish hardness for an Elk Grove Water District customer or one tap.",
       },
       {
-        question: "Can kitchen reverse osmosis be added during a softener replacement?",
+        question: "Is this a laboratory test of my Elk Grove tap water?",
         answer:
-          "It can be considered in the same project, but it remains a separate under-sink installation with its own cabinet space, feed, drain, faucet, filter access, and pricing requirements.",
+          "No. It is a plain-English summary of selected public utility and State records. A tap-specific question may require appropriate property sampling, and final equipment still requires provider, source, property, installation, and model-performance confirmation.",
       },
       {
-        question: "How do I get current Elk Grove installation pricing?",
+        question: "What are the installed water-system prices in Elk Grove?",
         answer:
-          "Call (510) 725-5120 with the address, provider, household goals, and photos of existing equipment or the proposed installation areas. Final pricing depends on equipment and project scope.",
+          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the recommendation.",
+      },
+      {
+        question: "Can an existing Elk Grove softener loop be reused?",
+        answer:
+          "Possibly, but reuse should be confirmed after the loop’s condition, pipe size, routing, shutoffs, bypass arrangement, drain access, power, and equipment clearance are reviewed. Replacement is not automatically a like-for-like installation.",
+      },
+      {
+        question: "Is financing available for an Elk Grove water system?",
+        answer:
+          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
       {
-        label: "Elk Grove Water District publications and water-quality reports",
+        label: "Elk Grove Water District 2025 Consumer Confidence Report index",
         href: "https://www.egwd.org/publications/",
-        note: "Official district page for current Consumer Confidence Reports, public-health-goal reporting, and water-planning documents.",
+        note: "Official District page linking the 2025 Consumer Confidence Report published in 2026 and stating the District’s compliance position.",
       },
       {
-        label: "Sacramento County Water Agency Consumer Confidence Reports",
-        href: "https://waterresources.saccounty.gov/us/en/water-agency/consumer-confidence-report.html",
-        note: "Official 2025 reporting page with separate resources for Sacramento County Water Agency service systems, including areas associated with Elk Grove addresses.",
+        label: "California Drinking Water Watch — Elk Grove Water District",
+        href: "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3616&tinwsys_st_code=CA",
+        note: "Official State Water Board record for active public water system CA3410008, including its wells and purchased-water connection.",
+      },
+      {
+        label: "SCWA 2025 Central & South Service Area Water Quality Report",
+        href: "https://waterresources.saccounty.gov/us/en/water-agency/consumer-confidence-report/scwa-2025-water-quality-report---central---south-service-area--c.html",
+        note: "Official report for SCWA’s Central and South Service Area, including 2025 source mix and provider-specific hardness tables.",
+      },
+      {
+        label: "Sacramento County Find My Water Company",
+        href: "https://waterresources.saccounty.gov/us/en/water-agency/find-my-water-company.html",
+        note: "Official address and parcel lookup explaining that more than 20 water purveyors serve Sacramento County.",
       },
     ],
+    report: {
+      zip: "95624",
+      modified: "2026-09-10",
+      reviewed: "Official District, County, and State records reviewed September 10, 2026",
+      title: "Two major provider paths—one address-level confirmation",
+      intro:
+        "Elk Grove Water District and SCWA - Laguna/Vineyard publish different records. Confirm the bill first, then use the matching system context before continuing to household sizing, installed price, financing, and optional contact.",
+      facts: [
+        {
+          value: "20+",
+          label: "Sacramento County water purveyors",
+          copy: "The County’s official provider page lists more than 20 purveyors and supplies an address lookup. A city name or ZIP is not final provider confirmation.",
+        },
+        {
+          value: "CA3410008",
+          label: "Elk Grove Water District",
+          copy: "The State lists the District as active. Its official page links the 2025 report published in 2026 and describes groundwater facilities plus purchased SCWA water.",
+        },
+        {
+          value: "CA3410029",
+          label: "SCWA - Laguna/Vineyard",
+          copy: "The State separately lists this active system. Its 2025 report describes approximately 65% surface water and 35% groundwater.",
+        },
+        {
+          value: "55 / 44 ppm",
+          label: "SCWA weighted hardness averages",
+          copy: "The SCWA report lists 55 ppm for surface water and 44 ppm for groundwater, with wider source ranges. These are not EGWD or tap-specific results.",
+        },
+      ],
+      limitation:
+        "These are selected provider-specific public facts, not a laboratory result for one faucet. Provider confirmation, the current official source, property plumbing and goals, household sizing, installation conditions, existing-equipment condition, and model-specific performance still control the final recommendation.",
+    },
     serviceSlugs: ["water-softeners", "whole-home-water-filtration", "reverse-osmosis"],
     relatedAreas: ["sacramento", "stockton", "manteca"],
   },

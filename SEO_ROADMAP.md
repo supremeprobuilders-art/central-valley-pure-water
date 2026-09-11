@@ -1,6 +1,6 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-09-04
+Last updated: 2026-09-10
 
 ## Strategy pivot — Free Water Report acquisition engine (2026-08-24)
 
@@ -255,6 +255,18 @@ Last updated: 2026-09-04
 - Added a crawlable Financing link to the shared desktop navigation, mobile navigation, and footer used by every service-area and service page.
 - Added Sacramento-specific rendered coverage plus a financing-link assertion across the full eight-city route set.
 
+### Sprint 16 — Two-provider Elk Grove report and replacement path
+
+- Rebuilt `/areas/elk-grove` around the connected “Elk Grove water report,” “water quality by ZIP,” provider-confirmation, installed-price, replacement-installation, and financing intents without changing any protected Water Check file.
+- Used Elk Grove Water District’s current report index, California Drinking Water Watch records for Elk Grove Water District (`CA3410008`) and SCWA - Laguna/Vineyard (`CA3410029`), Sacramento County Water Agency’s 2025 Central and South Service Area report, and the County’s provider lookup as the controlling sources.
+- Explained that Sacramento County lists more than 20 individual water purveyors and requires address or parcel lookup, preventing one provider or hardness value from being assigned to every Elk Grove address.
+- Added Elk Grove Water District’s active-system context and current 2025 report availability while avoiding unsupported District-wide hardness claims.
+- Added SCWA’s provider-specific 2025 source mix of approximately 65% surface water and 35% groundwater plus its 2022–2025 weighted hardness averages of 55 ppm for surface water and 44 ppm for groundwater, with clear warnings that these figures do not apply automatically to Elk Grove Water District or an individual tap.
+- Preserved the useful existing-system replacement path by retaining loop, bypass, drainage, power, clearance, and equipment-condition checks in the buyer guidance.
+- Stated that public records are not a laboratory test of an individual tap and that provider confirmation, current source review, property conditions, household sizing, installation conditions, existing-equipment condition, and model-specific performance still control the final recommendation.
+- Routed Elk Grove into `/water-check?zip=95624`, household and bathroom sizing, Standard `$3,495`, Standard Plus `$3,995`, Dual Tank Full `$5,495`, financing, call, text, and optional contact.
+- Added Elk Grove-specific rendered coverage for metadata, both PWSIDs, provider count, source mix, hardness context, limitations, replacement guidance, pricing, schema, official links, ZIP handoff, and financing.
+
 ## Current blockers
 
 - Vercel project metadata does not yet show native Git-triggered deployments from GitHub `main`; the automation currently deploys the exact repository artifact through the authenticated Vercel connection.
@@ -268,7 +280,7 @@ Last updated: 2026-09-04
 
 1. Connect or confirm Google Search Console and GA4/GTM so report impressions, organic clicks, report completions, price views, financing clicks, calls, optional contacts, and qualified leads can be reported rather than inferred.
 2. Review initial Modesto indexation and engagement evidence before repeating the pattern; do not create mass-generated ZIP or city pages.
-3. Review Modesto, Stockton, Tracy, Manteca, Turlock, and Sacramento indexation and engagement evidence before repeating the report-page pattern. If current official research supports distinct value, evaluate Elk Grove next for a provider-specific report upgrade without losing its useful replacement-installation intent.
+3. Review Modesto, Stockton, Tracy, Manteca, Turlock, Sacramento, and Elk Grove indexation and engagement evidence before repeating the report-page pattern. If current official research supports distinct value, evaluate Merced next for a deeper provider-first report upgrade without losing its useful new-versus-replacement planning intent.
 4. Keep the Water Report as the organic front door and use service pages only as supporting decision content.
 
 ### Daily sprint priority order
@@ -375,7 +387,7 @@ Last updated: 2026-09-04
 5. Turlock — published
 6. Sacramento — published
 7. Elk Grove — published
-8. Merced
+8. Merced — published
 
 ### Supporting local expansion
 
