@@ -89,7 +89,8 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable}`}
       lang="en"
     >
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">{children}<script src="/company-traffic.js" data-site="cvpw" defer />
+      </body>
     </html>
   );
 }
