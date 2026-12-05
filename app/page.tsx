@@ -192,7 +192,7 @@ export default function Home() {
       <div className="offer-bar">
         <span className="offer-pulse" aria-hidden="true" />
         <strong>Free Water Report</strong>
-        <span>No signup · See your system and installed price in about 2 minutes</span>
+        <span>No signup · See your report and system path in about 2 minutes</span>
         <Link href="/water-check">Check my ZIP</Link>
       </div>
 
@@ -234,11 +234,11 @@ export default function Home() {
         <div className="hero-overlay" aria-hidden="true" />
         <div className="hero-content">
           <p className="eyebrow light-eyebrow"><span /> Free California water report by ZIP</p>
-          <h1>See what&apos;s in your water.<br /><em>Then get your price.</em></h1>
+          <h1>See what&apos;s in your water.<br /><em>Then see what may help.</em></h1>
           <p className="hero-lede">
             Enter your ZIP to find the likely water supplier, understand selected
-            public monitoring records, match a practical system, and see installed
-            pricing and financing options—without signing up or speaking to a sales rep first.
+            public monitoring records, and review a practical system starting point—without
+            signing up or speaking to a sales rep first.
           </p>
           <div className="hero-actions">
             <Link className="button button-call" href="/water-check">
@@ -254,8 +254,8 @@ export default function Home() {
         </div>
         <aside className="hero-offer">
           <span className="hero-offer-label">About 2 minutes</span>
-          <strong>Your Water Report + price</strong>
-          <p>See public water-record context, a system starting point, installed pricing, and financing options before sharing contact information.</p>
+          <strong>Your Water Report + system path</strong>
+          <p>See public water-record context and a practical system starting point before sharing contact information.</p>
           <Link href="/water-check">Start free <span>→</span></Link>
         </aside>
       </section>
@@ -264,7 +264,7 @@ export default function Home() {
         <div><strong>Free</strong><span>No signup required</span></div>
         <div><strong>Local</strong><span>Likely supplier by ZIP</span></div>
         <div><strong>Clear</strong><span>Public records in plain English</span></div>
-        <div><strong>Complete</strong><span>System, price, and financing</span></div>
+        <div><strong>Useful</strong><span>Report and system guidance</span></div>
       </section>
 
       <section className="problem-strip">
@@ -342,7 +342,7 @@ export default function Home() {
         <div className="systems-cta">
           <div>
             <strong>Not sure which system fits your home?</strong>
-            <p>Start with your free Water Report, then see the system and installed-price path.</p>
+            <p>Start with your free Water Report, then see the system starting point for your home.</p>
           </div>
           <Link className="button button-call" href="/water-check">See my system match</Link>
         </div>
@@ -354,7 +354,7 @@ export default function Home() {
           <h2>From the first glass to every shower.</h2>
           <p>
             Better water should feel simple. Our team helps Central Valley
-            homeowners choose a practical system, understand the price, and
+            homeowners choose a practical system, understand the installation, and
             schedule a professional installation.
           </p>
           <PhoneButton>Call for today&apos;s special pricing</PhoneButton>
@@ -414,9 +414,9 @@ export default function Home() {
           </article>
           <article>
             <span className="process-step">03</span>
-            <div className="process-icon" aria-hidden="true">$</div>
-            <h3>See price and financing</h3>
-            <p>Use household and bathroom details to see the installed-price path, then call, finance, or request follow-up.</p>
+            <div className="process-icon" aria-hidden="true">✓</div>
+            <h3>See your system path</h3>
+            <p>Use household and bathroom details to see a suitable starting configuration, then request optional follow-up.</p>
           </article>
         </div>
       </section>
@@ -424,8 +424,8 @@ export default function Home() {
       <section className="quote-band">
         <div>
           <span>Free · No signup · About two minutes</span>
-          <h2>See your report, system, and installed price.</h2>
-          <p>No in-home sales appointment or lab sample is required to view the public-data report. Financing is available; lender terms control.</p>
+          <h2>See your report and system starting point.</h2>
+          <p>No in-home sales appointment or lab sample is required to view the public-data report. Optional follow-up is available when you are ready.</p>
         </div>
         <Link className="quote-band-call" href="/water-check">
           <small>Start with your ZIP</small>
@@ -492,12 +492,12 @@ export default function Home() {
             <p>Yes. Private-well conditions vary by property, so well-water recommendations begin with an assessment of the home and water concerns.</p>
           </details>
           <details>
-            <summary>How do I get the current special price?<span>+</span></summary>
-            <p>The free Water Report shows the installed-price path after household sizing: Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Standard-installation scope and exclusions apply; property conditions can change the final written proposal.</p>
+            <summary>How do I get a system recommendation?<span>+</span></summary>
+            <p>The free Water Report shows a practical starting point after household sizing. Final equipment and installation scope depend on the home, water source, and property conditions.</p>
           </details>
           <details>
             <summary>Is financing available?<span>+</span></summary>
-            <p>Yes. Review <Link href="/financing">financing options</Link> after pricing. Approval, rates, terms, fees, and monthly payments depend on the lender and applicant.</p>
+            <p>Yes. <Link href="/financing">Financing options</Link> are available after the equipment and installation scope are confirmed. Approval, rates, terms, fees, and monthly payments depend on the lender and applicant.</p>
           </details>
           <details>
             <summary>What can add to installation cost?<span>+</span></summary>

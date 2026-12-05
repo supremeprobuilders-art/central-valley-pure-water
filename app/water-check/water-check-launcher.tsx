@@ -41,11 +41,11 @@ export function WaterCheckLauncher() {
         <p>
           Enter a California ZIP code. We find the likely water supplier automatically,
           simplify selected recent public monitoring records, then show the treatment
-          path and current package pricing. See the report before giving us any contact info.
+          path for your household. See the report before giving us any contact info.
         </p>
         <ul className={styles.launcherBenefits}>
           <li><span aria-hidden="true">✓</span> Supplier found automatically</li>
-          <li><span aria-hidden="true">✓</span> $3,495 Standard Complete Home offer</li>
+          <li><span aria-hidden="true">✓</span> System guidance based on your report</li>
           <li><span aria-hidden="true">✓</span> Qualified lifetime warranty · written terms apply</li>
         </ul>
       </div>
@@ -82,9 +82,9 @@ export function WaterCheckLauncher() {
 
         <div className={styles.quickOffer}>
           <div>
-            <span>COMPLETE HOME PROMO</span>
-            <strong>$3,495</strong>
-            <small>Whole-home softener + kitchen RO + RO faucet + standard installation.</small>
+            <span>SYSTEM GUIDANCE</span>
+            <strong>Matched to your home</strong>
+            <small>Review a practical starting point based on your water report and household needs.</small>
           </div>
           <div>
             <span>FINANCING</span>

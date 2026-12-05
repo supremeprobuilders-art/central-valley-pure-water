@@ -33,7 +33,7 @@ test("renders production homepage metadata", async () => {
   const html = await response.text();
   assert.doesNotMatch(html, developmentPreviewMeta);
   assert.match(html, /<link[^>]+rel=["']canonical["'][^>]+href=["']https:\/\/www\.cvpurewater\.com\/?["']/i);
-  assert.match(html, /Free Water Report \+ Installed Prices \| Central Valley Pure Water/i);
+  assert.match(html, /Free Water Report by ZIP \| Central Valley Pure Water/i);
   assert.match(html, /"@type":"LocalBusiness"/i);
   assert.match(html, /href=["']https:\/\/www\.formadesignconsultants\.com\/["']/i);
   assert.match(html, /href=["']https:\/\/supremeprobuilders\.com\/["']/i);
@@ -43,7 +43,7 @@ test("renders production homepage metadata", async () => {
   assert.match(html, /Free California water check/i);
   assert.match(html, /without signing up or speaking to a sales rep first/i);
   assert.match(html, /One ZIP\. Three/i);
-  assert.match(html, /Standard \$3,495, Standard Plus \$3,995, and Dual Tank Full \$5,495/i);
+  assert.doesNotMatch(html, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(html, /href=["']\/areas\/merced["']/i);
 });
 
@@ -75,12 +75,12 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const modestoHtml = await modestoResponse.text();
-  assert.match(modestoHtml, /Free Modesto Water Report &amp; Installed System Prices/i);
+  assert.match(modestoHtml, /Free Modesto Water Report &amp; System Guidance/i);
   assert.match(modestoHtml, /Modesto System 5010010/i);
   assert.match(modestoHtml, /40% groundwater and 60% surface water/i);
   assert.match(modestoHtml, /average hardness of 199 parts per million/i);
   assert.match(modestoHtml, /not a laboratory test of water from your tap/i);
-  assert.match(modestoHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(modestoHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(modestoHtml, /href=["']\/water-check\?zip=95351["']/i);
   assert.match(modestoHtml, /href=["']\/financing["']/i);
   assert.match(modestoHtml, /City of Modesto 2025 Consumer Confidence Report/i);
@@ -91,12 +91,12 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const stocktonHtml = await stocktonResponse.text();
-  assert.match(stocktonHtml, /Free Stockton Water Report &amp; Installed System Prices/i);
+  assert.match(stocktonHtml, /Free Stockton Water Report &amp; System Guidance/i);
   assert.match(stocktonHtml, /Start with the provider—not a citywide assumption/i);
   assert.match(stocktonHtml, /23,926 tests on 3,432 samples for 237 constituents/i);
   assert.match(stocktonHtml, /150 ppm average groundwater hardness/i);
   assert.match(stocktonHtml, /not a laboratory test of water from a Stockton faucet/i);
-  assert.match(stocktonHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(stocktonHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(stocktonHtml, /href=["']\/water-check\?zip=95205["']/i);
   assert.match(stocktonHtml, /href=["']\/financing["']/i);
   assert.match(stocktonHtml, /Cal Water Stockton 2025 Water Quality Report/i);
@@ -109,14 +109,14 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const tracyHtml = await tracyResponse.text();
-  assert.match(tracyHtml, /Free Tracy Water Report &amp; Installed System Prices/i);
+  assert.match(tracyHtml, /Free Tracy Water Report &amp; System Guidance/i);
   assert.match(tracyHtml, /Why Tracy(?:’|&#x2019;)s changing water sources matter/i);
   assert.match(tracyHtml, /39% from the Delta-Mendota Canal/i);
   assert.match(tracyHtml, /56% from the Stanislaus River/i);
   assert.match(tracyHtml, /31\.0 mg\/L for South San Joaquin Irrigation District treated surface water/i);
   assert.match(tracyHtml, /264 mg\/L well-water average/i);
   assert.match(tracyHtml, /not a laboratory test of water from your tap/i);
-  assert.match(tracyHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(tracyHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(tracyHtml, /href=["']\/water-check\?zip=95376["']/i);
   assert.match(tracyHtml, /href=["']\/financing["']/i);
   assert.match(tracyHtml, /City of Tracy 2025 Water Quality Report/i);
@@ -129,12 +129,12 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const mantecaHtml = await mantecaResponse.text();
-  assert.match(mantecaHtml, /Free Manteca Water Report &amp; Installed System Prices/i);
+  assert.match(mantecaHtml, /Free Manteca Water Report &amp; System Guidance/i);
   assert.match(mantecaHtml, /Start with Manteca(?:’|&#x2019;)s provider and mixed water sources/i);
   assert.match(mantecaHtml, /active public water system CA3910005/i);
   assert.match(mantecaHtml, /approximately 50% City groundwater and 50% purchased surface water/i);
   assert.match(mantecaHtml, /not a laboratory test of water from your tap/i);
-  assert.match(mantecaHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(mantecaHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(mantecaHtml, /href=["']\/water-check\?zip=95337["']/i);
   assert.match(mantecaHtml, /href=["']\/financing["']/i);
   assert.match(mantecaHtml, /California Drinking Water Watch/i);
@@ -147,13 +147,13 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const turlockHtml = await turlockResponse.text();
-  assert.match(turlockHtml, /Free Turlock Water Report &amp; Installed System Prices/i);
+  assert.match(turlockHtml, /Free Turlock Water Report &amp; System Guidance/i);
   assert.match(turlockHtml, /Confirm Turlock city water or a private well first/i);
   assert.match(turlockHtml, /active public water system CA5010019/i);
   assert.match(turlockHtml, /14 active well facilities plus purchased treated surface water/i);
   assert.match(turlockHtml, /2025 report and certification as not available/i);
   assert.match(turlockHtml, /not a laboratory test of water from your tap/i);
-  assert.match(turlockHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(turlockHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(turlockHtml, /href=["']\/water-check\?zip=95380["']/i);
   assert.match(turlockHtml, /href=["']\/financing["']/i);
   assert.match(turlockHtml, /City of Turlock Water Quality Annual Reports/i);
@@ -166,13 +166,13 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const sacramentoHtml = await sacramentoResponse.text();
-  assert.match(sacramentoHtml, /Free Sacramento Water Report &amp; Installed System Prices/i);
+  assert.match(sacramentoHtml, /Free Sacramento Water Report &amp; System Guidance/i);
   assert.match(sacramentoHtml, /Start with the Sacramento provider—not a citywide assumption/i);
   assert.match(sacramentoHtml, /active public water system CA3410020/i);
   assert.match(sacramentoHtml, /about 80% from the American and Sacramento rivers and about 20% from groundwater wells/i);
   assert.match(sacramentoHtml, /system-average hardness of 83 mg\/L/i);
   assert.match(sacramentoHtml, /not a laboratory test of water from your tap/i);
-  assert.match(sacramentoHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(sacramentoHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(sacramentoHtml, /href=["']\/water-check\?zip=95814["']/i);
   assert.match(sacramentoHtml, /href=["']\/financing["']/i);
   assert.match(sacramentoHtml, /City of Sacramento Water Purveyor Map/i);
@@ -185,7 +185,7 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     { waitUntil() {}, passThroughOnException() {} },
   );
   const elkGroveHtml = await elkGroveResponse.text();
-  assert.match(elkGroveHtml, /Free Elk Grove Water Report &amp; Installed System Prices/i);
+  assert.match(elkGroveHtml, /Free Elk Grove Water Report &amp; System Guidance/i);
   assert.match(elkGroveHtml, /Start with the provider—Elk Grove does not have one citywide report/i);
   assert.match(elkGroveHtml, /more than 20 individual water purveyors/i);
   assert.match(elkGroveHtml, /active system CA3410008/i);
@@ -193,7 +193,7 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
   assert.match(elkGroveHtml, /approximately 65% surface water and 35% groundwater/i);
   assert.match(elkGroveHtml, /55 ppm weighted surface-water average and a 44 ppm weighted groundwater average/i);
   assert.match(elkGroveHtml, /not a laboratory test of water from your tap/i);
-  assert.match(elkGroveHtml, /Standard \$3,495, Standard Plus \$3,995, or Dual Tank Full \$5,495 installed/i);
+  assert.doesNotMatch(elkGroveHtml, /\$(?:3,495|3,995|4,995|5,495)/i);
   assert.match(elkGroveHtml, /href=["']\/water-check\?zip=95624["']/i);
   assert.match(elkGroveHtml, /href=["']\/financing["']/i);
   assert.match(elkGroveHtml, /Sacramento County Find My Water Company/i);
@@ -241,6 +241,8 @@ test("renders the protected approved Water Check funnel", async () => {
   assert.match(html, /"@type":"WebApplication"/i);
   assert.match(html, /tel:\+15107255120/i);
   assert.doesNotMatch(html, /<input[^>]+type=["']email["']/i);
+  assert.doesNotMatch(html, /\$(?:3,495|3,995|4,995|5,495)/i);
+  assert.doesNotMatch(html, /aria-pressed=["']true["']/i);
 });
 
 test("validates water-check API inputs before calling upstream sources", async () => {

@@ -35,7 +35,7 @@ export default function PartnersPage() {
         <h1>Give clients a useful water check.<br /><em>Get $100 when a referral installs.</em></h1>
         <p className={styles.lede}>
           Your unique link and QR code send the homeowner straight to their free California Water Check.
-          They see the likely supplier, public monitoring snapshot, treatment starting point, our $3,495 Standard package,
+          They see the likely supplier, public monitoring snapshot, treatment starting point,
           qualified lifetime-warranty language, and the financing path. We handle everything after the click.
         </p>
         <div className={styles.actions}>
@@ -52,7 +52,7 @@ export default function PartnersPage() {
       <section className={styles.how}>
         <div><strong>01</strong><h2>Share your exact link or QR</h2><p>Example: cvpurewater.com/r/yourcode. The referral code is attached for 30 days.</p></div>
         <div><strong>02</strong><h2>Client checks their water</h2><p>No signup is required to see the public-record Water Check and treatment path.</p></div>
-        <div><strong>03</strong><h2>Client sees price + financing</h2><p>$3,495 Standard offer, qualified lifetime-warranty language, and Hearth financing information are visible online.</p></div>
+        <div><strong>03</strong><h2>Client sees system guidance</h2><p>System information, qualified lifetime-warranty language, and financing information are available online.</p></div>
         <div><strong>04</strong><h2>You get the reward</h2><p>After an eligible referred installation is completed and paid, the $100 digital gift card becomes due.</p></div>
       </section>
 
@@ -67,15 +67,11 @@ export default function PartnersPage() {
       <section className={styles.offer}>
         <div>
           <p className={styles.kicker}>WHAT YOUR CLIENT SEES</p>
-          <h2>Water report first. System match second. Price before the sales call.</h2>
+          <h2>Water report first. System guidance second.</h2>
           <p>
-            Current Standard Complete Home promotional package: whole-home water softener + kitchen reverse osmosis
-            + RO faucet + standard installation for <strong>$3,495</strong>. Qualified lifetime warranty; written terms,
-            eligibility requirements, exclusions, and covered components control.
-          </p>
-          <p>
-            Costco&apos;s current EcoWater whole-home program directs shoppers to an in-home consultation for system pricing.
-            We publish our Standard package price up front so homeowners can compare current written scopes and quotes.
+            The Standard Complete Home configuration can include a whole-home water softener, kitchen reverse osmosis,
+            an RO faucet, and standard installation. Qualified lifetime warranty; written terms, eligibility requirements,
+            exclusions, and covered components control.
           </p>
           <Link href="/water-check" className={styles.primary}>Open the Water Check</Link>
         </div>

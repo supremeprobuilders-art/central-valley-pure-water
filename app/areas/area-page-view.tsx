@@ -116,7 +116,7 @@ export function AreaPageView({ page }: { page: AreaPage }) {
               <Link className="button button-ghost" href="/areas">Compare service areas <span aria-hidden="true">→</span></Link>
             )}
           </div>
-          <small>{page.report ? "Free, no signup, and no sales-representative conversation required before you see the report and installed-price path." : "Call to confirm service at your exact address. Equipment and pricing depend on the water source, property, goals, and installation conditions."}</small>
+          <small>{page.report ? "Free, no signup, and no sales-representative conversation required before you see the report and system guidance." : "Call to confirm service at your exact address. Equipment depends on the water source, property, goals, and installation conditions."}</small>
         </div>
         <aside className="service-hero-panel" aria-label={`${page.city} service highlights`}>
           <span>{page.county}</span>
@@ -152,7 +152,7 @@ export function AreaPageView({ page }: { page: AreaPage }) {
           <div className="area-report-action">
             <div>
               <span>Report first. Price next.</span>
-              <h3>See the likely supplier, system path, and all installed prices.</h3>
+              <h3>See the likely supplier and a practical system starting point.</h3>
               <p>{page.report.limitation}</p>
             </div>
             <div className="area-report-links">
@@ -224,7 +224,7 @@ export function AreaPageView({ page }: { page: AreaPage }) {
       </section>
 
       <section className="service-cta-band">
-        <div><span>{page.report ? `Free ${page.city} Water Report` : `${page.city} service availability`}</span><h2>{page.report ? "Get the report and installed price before you contact anyone." : "Discuss your property with the local team."}</h2><p>{page.report ? "Enter a ZIP, confirm the likely supplier, review public records, and size the starting system in about two minutes." : "Call with the address, water source, household needs, and the results you want from the system."}</p></div>
+        <div><span>{page.report ? `Free ${page.city} Water Report` : `${page.city} service availability`}</span><h2>{page.report ? "Get the report and system guidance before you contact anyone." : "Discuss your property with the local team."}</h2><p>{page.report ? "Enter a ZIP, confirm the likely supplier, review public records, and size the starting system in about two minutes." : "Call with the address, water source, household needs, and the results you want from the system."}</p></div>
         {page.report ? (
           <Link href={`/water-check?zip=${page.report.zip}`}><small>No signup required</small><strong>Start free</strong><span>Check {page.city} water by ZIP →</span></Link>
         ) : (

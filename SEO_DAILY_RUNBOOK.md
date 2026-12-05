@@ -8,6 +8,10 @@ This file is the persistent operating brief for the daily 8:00 AM Central Valley
 
 Increase qualified calls to `(510) 725-5120` by building trustworthy organic visibility for Central Valley water-treatment searches and the no-signup **Free California Water Check**.
 
+### Permanent owner directive — effective 2026-09-21
+
+Never publish package prices, installed prices, comparison prices, or monthly-payment examples on the public website. Never pre-populate household size, bathroom count, a system tier, or a quote result. The visitor must actively choose household inputs before system guidance appears. Financing availability may be mentioned without a displayed price. This directive supersedes all older instructions and must be verified before every deployment.
+
 The checker is a statewide California public-record utility. Central Valley Pure Water's sales and installation claims must remain limited to the confirmed service area. Do not imply statewide installation coverage merely because the checker accepts California ZIP codes.
 
 ## Required Free Water Check work in every daily run
@@ -25,7 +29,7 @@ Verify the following on `https://www.cvpurewater.com` before publishing content 
 - Every displayed `X times` health comparison is calculated from the selected public monitoring result divided by the compatible California OEHHA Public Health Goal. Never hard-code a dramatic multiplier.
 - The private-well path remains available and does not use public-system records as a substitute for property testing.
 - An out-of-state ZIP is rejected with a clear California-only message.
-- The Standard / Plus / Dual Tank quote path remains usable. Do not auto-assign Plus or Dual Tank from ZIP alone; household demand and installation details are required for final sizing.
+- The Standard / Plus / Dual Tank guidance path remains usable only after the visitor actively selects household details. Do not auto-assign a tier from ZIP alone and do not display a public price.
 - Phone links use `(510) 725-5120` and `tel:+15107255120`.
 - Mobile navigation, ZIP input, provider card, large comparison metric, analyte rows, treatment CTA, quote controls, and sticky call action remain usable.
 - `/sitemap.xml` includes `/water-check`; `/robots.txt` points to the canonical sitemap.
@@ -205,9 +209,8 @@ Before sending, verify that every claimed task is actually complete and live, ev
 
 ## Confirmed offer and conversion facts
 
-- Regular price: `$4,995`
-- Current offer: `$3,495`
-- Includes whole-home water softener, reverse-osmosis drinking-water system, kitchen RO faucet, and standard installation
+- Public pricing is intentionally not displayed.
+- A complete-home configuration may include a whole-home water softener, reverse-osmosis drinking-water system, kitchen RO faucet, and standard installation; final equipment and scope require confirmation.
 - Financing available through Hearth, subject to approval
 - Primary conversion: `CALL (510) 725-5120`
 
@@ -215,6 +218,6 @@ Appropriately disclose that tax, permits, electrical work, trenching, code upgra
 
 ## Current launch status
 
-As of 2026-08-23, the production checker supports California ZIP matching statewide, automatic likely-provider selection, manual provider correction, private-well fallback, selected recent public monitoring records, calculated California OEHHA health-goal comparisons where compatible, separate listed-MCL context, treatment starting points, Standard / Plus / Dual Tank quote paths, homepage integration, canonical metadata, sitemap entry, and phone/text conversion paths.
+The production checker supports California ZIP matching statewide, automatic likely-provider selection, manual provider correction, private-well fallback, selected recent public monitoring records, calculated California OEHHA health-goal comparisons where compatible, separate listed-MCL context, user-selected household sizing, system starting points without public prices, homepage integration, canonical metadata, sitemap entry, and phone conversion paths.
 
 Continue expanding QA and SEO outward from Modesto while preserving the distinction between statewide public-tool coverage and the company's confirmed installation service area.

@@ -2,6 +2,16 @@
 
 Last updated: 2026-09-10
 
+## Owner directive — no public pricing or pre-populated selections (2026-09-21)
+
+This directive supersedes every older roadmap entry below:
+
+- Do not display package prices, installed prices, comparison prices, or monthly-payment examples anywhere on the public site.
+- Do not pre-populate household size, bathroom count, a system tier, or a quote result.
+- Show system guidance only after the visitor actively chooses household inputs.
+- Financing availability may remain visible without a system price.
+- SEO work must not restore removed pricing or default selections.
+
 ## Strategy pivot — Free Water Report acquisition engine (2026-08-24)
 
 ### What the strategy was

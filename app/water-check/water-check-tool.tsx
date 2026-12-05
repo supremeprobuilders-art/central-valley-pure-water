@@ -285,8 +285,8 @@ function scrollToSection(element: Element | null, offset = 18) {
 export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip: string; initialReferralCode: string }) {
   const [zip, setZip] = useState(initialZip);
   const [report, setReport] = useState<WaterReport | null>(null);
-  const [people, setPeople] = useState<number | null>(2);
-  const [bathrooms, setBathrooms] = useState<number | null>(2);
+  const [people, setPeople] = useState<number | null>(null);
+  const [bathrooms, setBathrooms] = useState<number | null>(null);
   const [peopleChosen, setPeopleChosen] = useState(false);
   const [bathroomsChosen, setBathroomsChosen] = useState(false);
   const [lead, setLead] = useState<LeadForm>(blankLeadForm);
@@ -497,10 +497,6 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
     : dualRecommended
       ? "https://central-valley-pure-water.supreme-pro-2342.chatgpt.site/systems/cvpw-dual-tank-clean.png"
       : "https://central-valley-pure-water.supreme-pro-2342.chatgpt.site/systems/cvpw-standard-package-clean.png";
-  const installedPrice = privateWell ? null : dualRecommended ? 5495 : compactHousehold ? 3495 : 3995;
-  const installedPriceLabel = installedPrice === null
-    ? "Final price after water and property review"
-    : `$${installedPrice.toLocaleString("en-US")} installed`;
   const isUpgrade = !privateWell && matchedSystemName !== "Standard Complete Home System";
   const sizingConfirmed = peopleChosen && bathroomsChosen && people !== null && bathrooms !== null;
   const coverageItems = privateWell
@@ -508,7 +504,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
         ["Property address captured", "We use the exact address to finish the water-source match."],
         ["Current lab test reviewed", "A current property-specific test comes before final equipment selection."],
         ["Whole-home treatment plan", "Equipment is matched to the actual well-water results and household demand."],
-        ["Installation and payment review", "Final scope, price, and available financing are provided together."],
+        ["Installation and payment review", "Final scope and available financing are reviewed after the property assessment."],
       ]
     : [
         ["Whole-home hardness & scale stage", hardnessRecord ? `Included · matched to ${formatNumber(hardnessRecord.max / 17.1)} gpg highest result.` : "Included in the complete-home package."],
@@ -562,7 +558,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
           providerName: provider?.name ?? "Private well / property-specific water test",
           waterSystemId: provider?.pwsId ?? "PRIVATE-WELL",
           systemSize: matchedSystemName,
-          installedQuote: installedPriceLabel,
+          pricingStatus: "Provided after property review",
           referralCode: initialReferralCode,
           referralPage: initialReferralCode ? `/r/${initialReferralCode}` : "",
         }),
@@ -587,7 +583,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
       {initialReferralCode && (
         <div className="referral-active-banner" role="status">
           <span aria-hidden="true">✓</span>
-          <p><strong>Partner referral active</strong><small>Your referral code will stay attached to your water check, quote, and financing step.</small></p>
+          <p><strong>Partner referral active</strong><small>Your referral code will stay attached to your water check and follow-up request.</small></p>
         </div>
       )}
       <section className="water-check-hero">
@@ -627,7 +623,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
         <section className="water-check-proof">
           <div><strong>Auto matched</strong><span>No water-provider dropdown</span></div>
           <div><strong>Official records</strong><span>State monitoring results simplified</span></div>
-          <div><strong>Clear next step</strong><span>System, price, then financing</span></div>
+          <div><strong>Clear next step</strong><span>Report, system match, then consultation</span></div>
         </section>
       )}
 
@@ -683,7 +679,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
                   <span className="provider-kicker">Automatically matched from ZIP {report.zip}</span>
                   <h3>{provider.name}</h3>
                   <p>{provider.county} · System {provider.pwsId} · {sourceLabel(provider.source)}</p>
-                  <small className="provider-auto-note">✓ {provider.verification?.label || "State service-area and monitoring record matched"}. Your exact address is captured with the quote so overlapping ZIP boundaries can be resolved without another dropdown.</small>
+                  <small className="provider-auto-note">✓ {provider.verification?.label || "State service-area and monitoring record matched"}. Your exact address is captured only if you request follow-up, so overlapping ZIP boundaries can be confirmed.</small>
                 </div>
                 <div className="provider-actions">
                   <div className="provider-match-badge">
@@ -833,14 +829,14 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
 
           {!report.addressVerificationRequired && <section className="system-match-section" ref={sizingRef}>
             <div className="system-match-heading">
-              <p className="eyebrow light-eyebrow"><span /> Step 2 · Full package preselected</p>
-              <h2>Your ZIP matched the full package.</h2>
-              <p>Now choose people and bathrooms. We only change the tank capacity so the package can keep up with your home.</p>
+              <p className="eyebrow light-eyebrow"><span /> Step 2 · Size your household</p>
+              <h2>See the system starting point for your home.</h2>
+              <p>Choose people and bathrooms to see a suitable starting configuration. Nothing is preselected.</p>
             </div>
 
             <div className="default-system-strip">
               <span aria-hidden="true">✓</span>
-              <div><strong>Full package preselected for ZIP {report.zip}</strong><small>Whole-home softening, carbon treatment and kitchen reverse osmosis are included. Household demand chooses the tank size.</small></div>
+              <div><strong>Water report ready for ZIP {report.zip}</strong><small>Choose the household details below to view a system starting point based on demand.</small></div>
             </div>
 
             <div className="household-questions">
@@ -863,7 +859,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
                   <strong>{matchedSystemName}</strong>
                   <p>{people === 6 ? "6+" : people} people · {bathrooms === 5 ? "5+" : bathrooms} bathrooms · full treatment package</p>
                 </div>
-                <button type="button" onClick={() => scrollToSection(contactRef.current)}>Get installed price <span aria-hidden="true">↓</span></button>
+                <button type="button" onClick={() => scrollToSection(contactRef.current)}>Request a consultation <span aria-hidden="true">↓</span></button>
               </div>
             )}
 
@@ -908,7 +904,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
 
                   <p className="solution-certification-note">Specific contaminant-reduction coverage is confirmed against the exact proposed model&apos;s certifications before the quote is finalized.</p>
                   <button type="button" onClick={() => scrollToSection(contactRef.current)}>
-                    Get my installed, out-the-door price <span aria-hidden="true">↓</span>
+                    Request my system consultation <span aria-hidden="true">↓</span>
                   </button>
                 </div>
               </section>
@@ -918,9 +914,9 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
               {people !== null && bathrooms !== null ? (
                 <form className="water-lead-form" onSubmit={submitLead}>
                   <div className="lead-form-heading">
-                    <p className="eyebrow"><span /> Step 3 · Installed price</p>
-                    <h3>Get your out-the-door price.</h3>
-                    <p>Enter five quick details. We send the selected system, standard installation and any property-specific extras in one clear recap.</p>
+                    <p className="eyebrow"><span /> Step 3 · Optional follow-up</p>
+                    <h3>Request a system consultation.</h3>
+                    <p>Enter five quick details so our team can review the water report, household needs, and property-specific installation conditions.</p>
                   </div>
 
                   <div className="lead-form-summary" aria-label="Selected household details">
@@ -928,7 +924,6 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
                     <div><small>Bathrooms</small><strong>{bathrooms === 5 ? "5+" : bathrooms}</strong></div>
                     <div><small>Package</small><strong>{dualRecommended ? "Dual tank" : compactHousehold ? "Standard" : "Standard Plus"}</strong></div>
                     <div><small>ZIP</small><strong>{report.zip}</strong></div>
-                    <div className="lead-summary-price locked"><small>Installed price</small><strong>Shown after submission</strong></div>
                   </div>
 
                   <div className="lead-form-fields">
@@ -1005,7 +1000,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
                   </label>
 
                   <button className="lead-submit-button" type="submit" disabled={leadStatus !== "idle"}>
-                    {leadStatus === "submitting" ? "Building your installed price…" : leadStatus === "success" ? "Price request sent" : "Get my installed price & payment options"}<span aria-hidden="true">→</span>
+                    {leadStatus === "submitting" ? "Sending your request…" : leadStatus === "success" ? "Consultation request sent" : "Request my consultation"}<span aria-hidden="true">→</span>
                   </button>
                   <p className="lead-form-privacy">Your information is used to follow up on this request. We do not sell your contact information.</p>
                   <div className="lead-form-error" role="alert" aria-live="polite">{leadError}</div>
@@ -1014,7 +1009,7 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
                 <div className="lead-form-locked">
                   <span aria-hidden="true">↓</span>
                   <strong>Choose both household details above</strong>
-                  <p>Then your recommended system appears before the quote form.</p>
+                  <p>Then your system starting point appears before the optional follow-up form.</p>
                 </div>
               )}
             </div>
@@ -1022,25 +1017,19 @@ export function WaterCheckTool({ initialZip, initialReferralCode }: { initialZip
             {leadStatus === "success" && (
               <article className="quote-result-card" ref={matchRef}>
                 <div className="quote-result-main">
-                  <span className="match-badge">Installed-price recap</span>
-                  <p>Your preselected full package</p>
+                  <span className="match-badge">Consultation recap</span>
+                  <p>Your household system starting point</p>
                   <h3>{matchedSystemName}</h3>
-                  <div className="quote-price">
-                    <small>{privateWell ? "Personalized out-the-door installed price" : "Your selected complete-home package"}</small>
-                    <strong>{installedPriceLabel}</strong>
-                    {!privateWell && <span>Includes the full selected system and standard installation after property confirmation.</span>}
-                  </div>
                   <p className="offer-includes">{privateWell
-                    ? "Equipment and pricing are finalized after current well testing and a property review."
-                    : "Includes the matched whole-home package, kitchen reverse osmosis, RO faucet and standard installation. Property-specific extras are shown separately before scheduling."}</p>
+                    ? "Equipment is selected after current well testing and a property review."
+                    : "The team will confirm the appropriate equipment and installation scope after reviewing the property."}</p>
                   <a className="quote-call-button" href="tel:+15107255120">Call (510) 725-5120 <span>→</span></a>
                 </div>
                 <div className="financing-option-card">
                   <span>Payment option</span>
                   <h4>Financing options available</h4>
-                  <p>See personalized payment options for the installed price shown above. Approval and available terms vary.</p>
+                  <p>Financing options are available after the equipment and installation scope are confirmed. Approval and available terms vary.</p>
                   <ul>
-                    <li><span>✓</span> Use the installed price above</li>
                     <li><span>✓</span> Check personalized options without affecting your credit score</li>
                     <li><span>✓</span> Compare available lender terms securely</li>
                   </ul>

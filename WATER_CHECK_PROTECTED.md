@@ -14,6 +14,8 @@ Protected files:
 
 SEO, content, city-page, schema, internal-linking, and automated growth work must not edit, replace, redesign, roll back, rename, delete, or regenerate any protected file. SEO may link to `/water-check` from other pages and may improve supporting pages without changing this funnel.
 
-Only an explicit owner request to change the Water Check authorizes edits. Any authorized change must preserve the ZIP-to-provider report, on-page contaminant details, household and bathroom sizing, installed pricing, financing path, referral code, lead routing, mobile behavior, and official-source links unless the owner specifically requests otherwise.
+Only an explicit owner request to change the Water Check authorizes edits. The owner explicitly removed public pricing and pre-populated selections on 2026-09-21. Future work must preserve the ZIP-to-provider report, on-page contaminant details, blank-by-default household and bathroom controls, system guidance without public prices, financing availability, referral code, lead routing, mobile behavior, and official-source links unless the owner specifically requests otherwise.
+
+Never display package prices, installed prices, comparison prices, or a preselected household/system state on `/water-check`.
 
 Before every production deployment, run the rendered test named `renders the protected approved Water Check funnel`. A failed protection test blocks deployment.

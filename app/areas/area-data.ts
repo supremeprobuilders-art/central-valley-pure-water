@@ -38,13 +38,13 @@ export const areaPages: AreaPage[] = [
     slug: "modesto",
     city: "Modesto",
     county: "Stanislaus County",
-    title: "Free Modesto Water Report & Installed System Prices",
+    title: "Free Modesto Water Report & System Guidance",
     eyebrow: "Modesto water quality by ZIP code",
-    metaTitle: "Modesto Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Modesto Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "See Modesto’s 2025 public water report, likely supplier, hardness context, system path, installed prices, and financing by ZIP—free, with no signup.",
+      "See Modesto’s 2025 public water report, likely supplier, hardness context, system path, system options, and financing by ZIP—free, with no signup.",
     hero:
-      "Enter a Modesto ZIP to see the likely public-water supplier, a plain-English public-record summary, a suitable system path, and installed pricing before any optional contact.",
+      "Enter a Modesto ZIP to see the likely public-water supplier, a plain-English public-record summary, a suitable system path, and system guidance before any optional contact.",
     overviewTitle: "What the 2025 Modesto water report can—and cannot—tell you",
     overview: [
       "The City of Modesto’s 2025 Consumer Confidence Report covers Modesto System 5010010, including Empire. The City says the system met applicable federal and state drinking-water standards. It also reports that approximately 40% of the water supplied in 2025 came from groundwater wells and 60% from surface water treated at the Modesto Reservoir plant before mixing in the distribution system.",
@@ -54,14 +54,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Free report before signup",
       "2025 City records explained",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You see scale or spotting and want to compare the city’s reported hardness context with whole-home softening.",
       "You are researching what is in Modesto tap water and want the official public report explained in plain English.",
       "You want to compare a whole-home path with dedicated reverse osmosis for drinking and cooking water.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -87,19 +87,19 @@ export const areaPages: AreaPage[] = [
         copy: "Review dated monitoring context and official sources in plain English, including the difference between an enforceable MCL and a non-enforceable public-health goal where relevant.",
       },
       {
-        title: "See the system and installed price",
-        copy: "Choose household size and bathrooms to see the starting configuration: Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed.",
+        title: "See the system and system guidance",
+        copy: "Choose household size and bathrooms to see a suitable Standard, Standard Plus, or Dual Tank Full starting configuration.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms control financing; property verification controls the final scope.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms control financing; property verification controls the final scope.",
       },
     ],
     faqs: [
       {
         question: "Is the Modesto Water Report free and available without signup?",
         answer:
-          "Yes. Enter a California city or ZIP to see the likely public-water supplier, public-record context, a suitable system starting point, installed pricing, and financing availability before any optional contact request.",
+          "Yes. Enter a California city or ZIP to see the likely public-water supplier, public-record context, a suitable system starting point, system guidance, and financing availability before any optional contact request.",
       },
       {
         question: "What does the City of Modesto’s 2025 water report say?",
@@ -117,14 +117,14 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of relevant public utility monitoring records. A tap-specific question may require appropriate property sampling, and any final equipment recommendation still requires provider, source, property, installation, and model-performance confirmation.",
       },
       {
-        question: "What are the installed water-system prices in Modesto?",
+        question: "How is a home water system selected in Modesto?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
       },
       {
         question: "Is financing available for a Modesto water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -145,7 +145,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official 2025 report reviewed August 28, 2026",
       title: "A two-minute starting point for a Modesto address",
       intro:
-        "Use the City’s utility-wide report as context, then run the free ZIP lookup to confirm the likely supplier and continue to household sizing, installed price, financing, and optional contact.",
+        "Use the City’s utility-wide report as context, then run the free ZIP lookup to confirm the likely supplier and continue to household sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "5010010",
@@ -178,13 +178,13 @@ export const areaPages: AreaPage[] = [
     slug: "stockton",
     city: "Stockton",
     county: "San Joaquin County",
-    title: "Free Stockton Water Report & Installed System Prices",
+    title: "Free Stockton Water Report & System Guidance",
     eyebrow: "Stockton water quality by ZIP code",
-    metaTitle: "Stockton Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Stockton Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "Check the likely Stockton water provider, current public report context, system path, installed prices, and financing by ZIP—free, with no signup.",
+      "Check the likely Stockton water provider, current public report context, system path, system options, and financing by ZIP—free, with no signup.",
     hero:
-      "Enter a Stockton ZIP to identify the likely provider, review current public monitoring context, and continue to system sizing and installed pricing before any optional contact.",
+      "Enter a Stockton ZIP to identify the likely provider, review current public monitoring context, and continue to system sizing and system guidance before any optional contact.",
     overviewTitle: "Start with the provider—not a citywide assumption",
     overview: [
       "Stockton does not have one public-water report that applies to every address. The City directs residents to an address lookup because service may come from the City of Stockton Municipal Utilities Department, California Water Service, or another local provider. A ZIP is a useful starting point, but the provider name and public-water-system ID on the current bill control which report should be reviewed.",
@@ -194,14 +194,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Provider confirmation first",
       "2025 public records explained",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You do not know which water utility serves the Stockton address or which annual report applies.",
       "You see scale or spotting and want to compare the provider’s hardness context with whole-home softening.",
       "You want to separate whole-home filtration from dedicated reverse osmosis for drinking and cooking water.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -228,11 +228,11 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms and final property verification control.",
       },
     ],
     faqs: [
@@ -257,14 +257,14 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of relevant public utility monitoring records. Tap-specific questions may require appropriate property sampling, and provider, source, plumbing, installation, and model-performance confirmation still control the final recommendation.",
       },
       {
-        question: "What are the installed water-system prices in Stockton?",
+        question: "How is a home water system selected in Stockton?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control.",
       },
       {
         question: "Is financing available for a Stockton water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -290,7 +290,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official 2025 sources reviewed August 30, 2026",
       title: "A provider-first starting point for a Stockton address",
       intro:
-        "Use the City’s provider lookup and current utility records as context, then run the free ZIP lookup to identify the likely supplier and continue to system sizing, installed price, financing, and optional contact.",
+        "Use the City’s provider lookup and current utility records as context, then run the free ZIP lookup to identify the likely supplier and continue to system sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "Multiple",
@@ -323,13 +323,13 @@ export const areaPages: AreaPage[] = [
     slug: "tracy",
     city: "Tracy",
     county: "San Joaquin County",
-    title: "Free Tracy Water Report & Installed System Prices",
+    title: "Free Tracy Water Report & System Guidance",
     eyebrow: "Tracy water quality and hardness by ZIP",
-    metaTitle: "Tracy Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Tracy Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "See Tracy’s 2025 public water report, source-specific hardness context, likely supplier, system path, installed prices, and financing by ZIP—free.",
+      "See Tracy’s 2025 public water report, source-specific hardness context, likely supplier, system path, system options, and financing by ZIP—free.",
     hero:
-      "Enter a Tracy ZIP to see the likely public-water supplier, dated City monitoring context, a suitable system path, and installed pricing before any optional contact.",
+      "Enter a Tracy ZIP to see the likely public-water supplier, dated City monitoring context, a suitable system path, and system guidance before any optional contact.",
     overviewTitle: "Why Tracy’s changing water sources matter for a home-system plan",
     overview: [
       "The City of Tracy’s 2025 Water Quality Report says its supply came primarily from two treated surface-water sources, with smaller groundwater and aquifer-storage contributions. The report lists approximately 39% from the Delta-Mendota Canal, 56% from the Stanislaus River, 5% from groundwater, and 0.15% from aquifer storage and recovery. Because sources can blend and change, one citywide number cannot predict conditions at one address.",
@@ -340,13 +340,13 @@ export const areaPages: AreaPage[] = [
       "Free report before signup",
       "2025 City sources explained",
       "Source-specific hardness context",
-      "All installed prices visible",
+      "All system options visible",
     ],
     helpfulFor: [
       "You see scale or spotting and want to understand why Tracy’s reported hardness varies by source.",
       "You are searching what is in Tracy tap water and want the current City report summarized in plain English.",
       "You want to compare whole-home hardness treatment with dedicated kitchen reverse osmosis without treating them as the same job.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -373,18 +373,18 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms control financing; property verification controls the final scope.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms control financing; property verification controls the final scope.",
       },
     ],
     faqs: [
       {
         question: "Is the Tracy Water Report free and available without signup?",
         answer:
-          "Yes. Enter a California city or ZIP to see the likely public-water supplier, public-record context, a suitable system starting point, installed pricing, and financing availability before any optional contact request.",
+          "Yes. Enter a California city or ZIP to see the likely public-water supplier, public-record context, a suitable system starting point, system guidance, and financing availability before any optional contact request.",
       },
       {
         question: "What does Tracy’s 2025 water report say about its supply?",
@@ -407,9 +407,9 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of public utility monitoring records. A tap-specific concern may require appropriate property sampling, and the final recommendation still requires provider, current-source, property, installation, and model-performance confirmation.",
       },
       {
-        question: "What are the installed water-system prices in Tracy?",
+        question: "How is a home water system selected in Tracy?",
         answer:
-          "The confirmed installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank. Final scope depends on property verification, and financing is available subject to lender terms.",
+          "The confirmed system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank. Final scope depends on property verification, and financing is available subject to lender terms.",
       },
     ],
     sources: [
@@ -458,13 +458,13 @@ export const areaPages: AreaPage[] = [
     slug: "manteca",
     city: "Manteca",
     county: "San Joaquin County",
-    title: "Free Manteca Water Report & Installed System Prices",
+    title: "Free Manteca Water Report & System Guidance",
     eyebrow: "Manteca water quality by ZIP code",
-    metaTitle: "Manteca Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Manteca Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "Check the likely Manteca water provider, current public-system context, system path, installed prices, and financing by ZIP—free, with no signup.",
+      "Check the likely Manteca water provider, current public-system context, system path, system options, and financing by ZIP—free, with no signup.",
     hero:
-      "Enter a Manteca ZIP to see the likely public-water supplier, current official source context, a suitable complete-home path, and installed pricing before any optional contact.",
+      "Enter a Manteca ZIP to see the likely public-water supplier, current official source context, a suitable complete-home path, and system guidance before any optional contact.",
     overviewTitle: "Start with Manteca’s provider and mixed water sources",
     overview: [
       "California Drinking Water Watch identifies Manteca, City of as active public water system CA3910005. The State record lists purchased treated surface water from South San Joaquin Irrigation District alongside multiple active City wells. Confirm that provider name and PWSID on the current bill because ZIP codes and water-service boundaries are not authoritative utility boundaries.",
@@ -474,14 +474,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Provider and PWSID first",
       "Mixed-source context explained",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You are searching for a Manteca water report and want to confirm which public system serves the address.",
       "You see scale or spotting and want a responsible whole-home path without relying on an invented citywide hardness number.",
       "You want to separate whole-home softening or filtration from dedicated reverse osmosis for drinking and cooking.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -508,11 +508,11 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms and final property verification control.",
       },
     ],
     faqs: [
@@ -537,14 +537,14 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of selected public utility and regulator records. A tap-specific question may require appropriate property sampling, and final equipment still requires provider, source, property, installation, and model-performance confirmation.",
       },
       {
-        question: "What are the installed water-system prices in Manteca?",
+        question: "How is a home water system selected in Manteca?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
       },
       {
         question: "Is financing available for a Manteca water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -570,7 +570,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official City and State records reviewed September 1, 2026",
       title: "A provider-first starting point for a Manteca address",
       intro:
-        "Use current City and State records to confirm the public system and understand the mixed-source context, then continue to household sizing, installed price, financing, and optional contact.",
+        "Use current City and State records to confirm the public system and understand the mixed-source context, then continue to household sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "CA3910005",
@@ -603,13 +603,13 @@ export const areaPages: AreaPage[] = [
     slug: "turlock",
     city: "Turlock",
     county: "Stanislaus County",
-    title: "Free Turlock Water Report & Installed System Prices",
+    title: "Free Turlock Water Report & System Guidance",
     eyebrow: "Turlock water quality by ZIP code",
-    metaTitle: "Turlock Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Turlock Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "Check the likely Turlock water provider, current public-system context, city-versus-well path, installed prices, and financing by ZIP—free.",
+      "Check the likely Turlock water provider, current public-system context, city-versus-well path, system options, and financing by ZIP—free.",
     hero:
-      "Enter a Turlock ZIP to see the likely public-water supplier, current official system context, the municipal-versus-private-well path, and installed pricing before any optional contact.",
+      "Enter a Turlock ZIP to see the likely public-water supplier, current official system context, the municipal-versus-private-well path, and system guidance before any optional contact.",
     overviewTitle: "Confirm Turlock city water or a private well first",
     overview: [
       "California Drinking Water Watch identifies Turlock, City of as active public water system CA5010019. The current State record lists purchased treated surface water from the Stanislaus Regional Water Authority alongside active City wells. Confirm the provider and PWSID on the current bill because a city name or ZIP code does not prove which utility record controls an address.",
@@ -620,14 +620,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Provider and PWSID first",
       "Municipal and well paths separated",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You are searching for a Turlock water report and want to confirm which public system serves the address.",
       "You see scale or spotting and want a responsible whole-home path without relying on one unsupported citywide hardness number.",
       "Your property uses a private well and you want current testing and property conditions reviewed before equipment selection.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -654,11 +654,11 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms and final property verification control.",
       },
     ],
     faqs: [
@@ -683,14 +683,14 @@ export const areaPages: AreaPage[] = [
           "No. A private well is property-specific and is not represented by the City public-system record. Appropriate current testing plus well, pressure, flow, household, plumbing, and installation details should guide the recommendation.",
       },
       {
-        question: "What are the installed water-system prices in Turlock?",
+        question: "How is a home water system selected in Turlock?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Current source, property conditions, and final scope still control the recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Current source, property conditions, and final scope still control the recommendation.",
       },
       {
         question: "Is financing available for a Turlock water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -721,7 +721,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official City and State records reviewed September 2, 2026",
       title: "A source-aware starting point for a Turlock property",
       intro:
-        "Confirm City water or a private well first, use the controlling current evidence, then continue to household sizing, installed price, financing, and optional contact.",
+        "Confirm City water or a private well first, use the controlling current evidence, then continue to household sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "CA5010019",
@@ -754,13 +754,13 @@ export const areaPages: AreaPage[] = [
     slug: "sacramento",
     city: "Sacramento",
     county: "Sacramento County",
-    title: "Free Sacramento Water Report & Installed System Prices",
+    title: "Free Sacramento Water Report & System Guidance",
     eyebrow: "Sacramento water quality by ZIP code",
-    metaTitle: "Sacramento Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Sacramento Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "Check the likely Sacramento water provider, 2025 City hardness context, installed system prices, and financing by ZIP—free, with no signup.",
+      "Check the likely Sacramento water provider, 2025 City hardness context, system guidance, and financing by ZIP—free, with no signup.",
     hero:
-      "Enter a Sacramento ZIP to see the likely public-water supplier, a plain-English public-record summary, a suitable system path, and installed pricing before any optional contact.",
+      "Enter a Sacramento ZIP to see the likely public-water supplier, a plain-English public-record summary, a suitable system path, and system guidance before any optional contact.",
     overviewTitle: "Start with the Sacramento provider—not a citywide assumption",
     overview: [
       "Sacramento does not have one water provider or annual report that applies to every address. The City’s official water-purveyor map shows City of Sacramento Water alongside Sacramento County Water Agency, Sacramento Suburban Water District, California American Water, Golden State Water Company, and smaller systems. Use the ZIP lookup as a starting point, then confirm the provider and PWSID on the current bill.",
@@ -771,14 +771,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Provider and PWSID first",
       "2025 City records explained",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You are searching for a Sacramento water report and want to confirm which public system serves the address.",
       "You notice spotting or scale and want to compare the City report’s source-specific hardness context with a whole-home softening path.",
       "You want to separate whole-home softening or filtration from dedicated reverse osmosis for drinking and cooking water.",
-      "You want confirmed installed pricing and financing availability before speaking with a sales representative.",
+      "You want confirmed system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -805,11 +805,11 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms and final property verification control.",
       },
     ],
     faqs: [
@@ -834,14 +834,14 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of selected public utility records. A tap-specific question may require appropriate property sampling, and final equipment still requires provider, source, property, installation, household-sizing, and model-performance confirmation.",
       },
       {
-        question: "What are the installed water-system prices in Sacramento?",
+        question: "How is a home water system selected in Sacramento?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the final recommendation.",
       },
       {
         question: "Is financing available for a Sacramento water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -867,7 +867,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official City and State records reviewed September 4, 2026",
       title: "A provider-first starting point for a Sacramento address",
       intro:
-        "Confirm the provider and current report, then use the City record as applicable context before continuing to household sizing, installed price, financing, and optional contact.",
+        "Confirm the provider and current report, then use the City record as applicable context before continuing to household sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "CA3410020",
@@ -900,13 +900,13 @@ export const areaPages: AreaPage[] = [
     slug: "elk-grove",
     city: "Elk Grove",
     county: "Sacramento County",
-    title: "Free Elk Grove Water Report & Installed System Prices",
+    title: "Free Elk Grove Water Report & System Guidance",
     eyebrow: "Elk Grove water quality by ZIP code",
-    metaTitle: "Elk Grove Water Report & Installed Prices | CV Pure Water",
+    metaTitle: "Elk Grove Water Report & System Guidance | CV Pure Water",
     metaDescription:
-      "Check the likely Elk Grove water provider, current public-report context, system path, installed prices, and financing by ZIP—free, with no signup.",
+      "Check the likely Elk Grove water provider, current public-report context, system path, system options, and financing by ZIP—free, with no signup.",
     hero:
-      "Enter an Elk Grove ZIP to identify the likely public-water supplier, compare the correct official report, and continue to system sizing and installed pricing before any optional contact.",
+      "Enter an Elk Grove ZIP to identify the likely public-water supplier, compare the correct official report, and continue to system sizing and system guidance before any optional contact.",
     overviewTitle: "Start with the provider—Elk Grove does not have one citywide report",
     overview: [
       "Sacramento County’s official provider page lists more than 20 individual water purveyors countywide and provides an address lookup. Elk Grove Water District and Sacramento County Water Agency are two relevant systems, but neither provider name should be assigned from the words “Elk Grove” or from a ZIP alone. Start with the ZIP lookup, then confirm the supplier and public-water-system ID on the current bill.",
@@ -917,14 +917,14 @@ export const areaPages: AreaPage[] = [
     highlights: [
       "Provider and PWSID first",
       "2025 public reports explained",
-      "All installed prices visible",
+      "All system options visible",
       "Financing available",
     ],
     helpfulFor: [
       "You are searching for an Elk Grove water report and need to know which provider’s annual report applies.",
       "You see scale or spotting and want to compare provider-specific hardness context with a whole-home softening path.",
       "You are replacing an older system and want the existing loop, bypass, drain, power, and clearance reviewed before reuse.",
-      "You want installed pricing and financing availability before speaking with a sales representative.",
+      "You want system guidance and financing availability before speaking with a sales representative.",
     ],
     decisions: [
       {
@@ -951,11 +951,11 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Size the starting system",
-        copy: "Choose household size and bathrooms to see Standard $3,495, Standard Plus $3,995, or Dual Tank Full $5,495 installed. Three or more bathrooms plus four or more people selects Dual Tank Full.",
+        copy: "Choose household size and bathrooms to see Standard, Standard Plus, or Dual Tank Full as a starting configuration. Three or more bathrooms plus four or more people selects Dual Tank Full.",
       },
       {
         title: "Choose the next step",
-        copy: "Review financing availability, call, text, or optionally share contact details after receiving the report and price. Lender terms and final property verification control.",
+        copy: "Review financing availability, call, text, or optionally share contact details after reviewing the report and system starting point. Lender terms and final property verification control.",
       },
     ],
     faqs: [
@@ -980,9 +980,9 @@ export const areaPages: AreaPage[] = [
           "No. It is a plain-English summary of selected public utility and State records. A tap-specific question may require appropriate property sampling, and final equipment still requires provider, source, property, installation, and model-performance confirmation.",
       },
       {
-        question: "What are the installed water-system prices in Elk Grove?",
+        question: "How is a home water system selected in Elk Grove?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Property conditions and final scope still control the recommendation.",
       },
       {
         question: "Can an existing Elk Grove softener loop be reused?",
@@ -992,7 +992,7 @@ export const areaPages: AreaPage[] = [
       {
         question: "Is financing available for an Elk Grove water system?",
         answer:
-          "Yes. Financing is available after you see the installed-price path. Approval, payment, rate, term, and other conditions are determined by the lender.",
+          "Yes. Financing is available after you see the system-selection path. Approval, payment, rate, term, and other conditions are determined by the lender.",
       },
     ],
     sources: [
@@ -1023,7 +1023,7 @@ export const areaPages: AreaPage[] = [
       reviewed: "Official District, County, and State records reviewed September 10, 2026",
       title: "Two major provider paths—one address-level confirmation",
       intro:
-        "Elk Grove Water District and SCWA - Laguna/Vineyard publish different records. Confirm the bill first, then use the matching system context before continuing to household sizing, installed price, financing, and optional contact.",
+        "Elk Grove Water District and SCWA - Laguna/Vineyard publish different records. Confirm the bill first, then use the matching system context before continuing to household sizing, system guidance, financing, and optional contact.",
       facts: [
         {
           value: "20+",
@@ -1060,20 +1060,20 @@ export const areaPages: AreaPage[] = [
     eyebrow: "Merced water quality and buyer guidance",
     metaTitle: "Merced Water Report & Water Systems | Central Valley Pure Water",
     metaDescription:
-      "Start with Merced’s official 2025 water report, then compare softening, whole-home filtration, RO, installed prices, and financing by ZIP.",
+      "Start with Merced’s official 2025 water report, then compare softening, whole-home filtration, RO, system options, and financing by ZIP.",
     hero:
       "Use the current provider report as a starting point, then separate whole-home hardness, a defined filtration objective, and dedicated kitchen drinking water before choosing equipment.",
     overviewTitle: "Start with the provider report, then plan for the property",
     overview: [
       "The City of Merced publishes an annual Consumer Confidence Report with water-quality and test-result information for its drinking-water system. Its current official page links the Reporting Year 2025 report in English, Spanish, and Hmong. That City report applies only when the current water bill confirms the City of Merced as the supplier; ZIP codes and city names do not establish the provider for every address.",
       "A public utility report gives system-wide context rather than a laboratory result from one home’s faucet. For a useful project plan, identify the household’s actual concern, confirm whether it affects the whole home or only drinking and cooking water, and review the incoming line, drainage, power, equipment clearance, kitchen cabinet, and existing equipment. Those property details and model-specific performance still control the final recommendation.",
-      "The free Water Report connects those steps without requiring signup before value: enter a ZIP, confirm the likely supplier, review relevant public records, see a suitable system starting point, add household and bathroom sizing, and view installed pricing and financing availability before optional contact.",
+      "The free Water Report connects those steps without requiring signup before value: enter a ZIP, confirm the likely supplier, review relevant public records, see a suitable system starting point, add household and bathroom sizing, and view system guidance and financing availability before optional contact.",
     ],
     highlights: [
       "Current official report link",
       "Provider confirmation first",
       "Whole-home and kitchen paths",
-      "Installed prices before contact",
+      "System guidances before contact",
     ],
     helpfulFor: [
       "You recently bought a Merced home and want a clear starting point before comparing equipment.",
@@ -1106,7 +1106,7 @@ export const areaPages: AreaPage[] = [
       },
       {
         title: "Define and size the path",
-        copy: "Separate hardness, whole-home filtration, and kitchen drinking water, then provide household and bathroom counts to see the starting configuration and installed price.",
+        copy: "Separate hardness, whole-home filtration, and kitchen drinking water, then provide household and bathroom counts to see the starting configuration and system guidance.",
       },
       {
         title: "Verify before installation",
@@ -1130,14 +1130,14 @@ export const areaPages: AreaPage[] = [
           "No. A softener is selected around a hardness objective, while whole-home filtration should be selected around a defined filtration objective. Kitchen reverse osmosis is a separate point-of-use drinking-water path.",
       },
       {
-        question: "What are the installed water-system prices for Merced homes?",
+        question: "How is a home water system selected for a Merced home?",
         answer:
-          "The confirmed starting installed prices are Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495. Three or more bathrooms plus four or more people selects Dual Tank Full. Final property scope still controls the recommendation.",
+          "The confirmed starting system options are Standard, Standard Plus, and Dual Tank Full. Three or more bathrooms plus four or more people selects Dual Tank Full. Final property scope still controls the recommendation.",
       },
       {
         question: "Is financing available for a Merced water system?",
         answer:
-          "Yes. Financing is available, with approval, rate, payment, term, and other conditions controlled by the lender. The free Water Report shows the installed-price path before optional contact.",
+          "Yes. Financing is available, with approval, rate, payment, term, and other conditions controlled by the lender. The free Water Report shows the system-selection path before optional contact.",
       },
     ],
     sources: [

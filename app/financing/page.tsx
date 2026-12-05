@@ -11,7 +11,7 @@ const hearthApplicationUrl =
 export const metadata: Metadata = {
   title: "Water System Financing | Central Valley Pure Water",
   description:
-    "See the $3,495 Central Valley Pure Water package price first, then review Hearth financing options. Hearth prequalification uses a soft credit inquiry with no score impact.",
+    "Review financing options for a Central Valley Pure Water system. Prequalification uses a soft credit inquiry with no score impact.",
   alternates: { canonical: "/financing" },
 };
 
@@ -30,11 +30,10 @@ export default function FinancingPage() {
 
       <section className={styles.hero}>
         <p className={styles.kicker}>FINANCING</p>
-        <h1>See the $3,495 price.<br /><em>Then check your payment options.</em></h1>
+        <h1>Explore financing.<br /><em>After your system scope is confirmed.</em></h1>
         <p>
-          Our current Complete Home promotional package is <strong>$3,495</strong> with standard installation.
-          Hearth says its prequalification process uses a soft credit inquiry that does not affect your credit score.
-          Financing is subject to lender approval and terms.
+          Prequalification uses a soft credit inquiry that does not affect your credit score.
+          Your system and installation scope are confirmed separately. Financing is subject to lender approval and terms.
         </p>
         <div className={styles.actions}>
           <a className={styles.primary} href={financingUrl} target="_blank" rel="noopener noreferrer">
@@ -58,8 +57,8 @@ export default function FinancingPage() {
           </a>
         </div>
         <aside>
-          <strong>$3,495</strong>
-          <span>Current promotional package</span>
+          <strong>Complete Home System</strong>
+          <span>Final equipment and installation scope confirmed separately</span>
           <ul>
             <li>Whole-home water softener</li>
             <li>Kitchen reverse osmosis system</li>
@@ -106,13 +105,13 @@ export default function FinancingPage() {
 
       <section className={styles.steps}>
         <article><span>1</span><h3>Check your water</h3><p>See the likely supplier, public monitoring snapshot, and treatment starting point.</p></article>
-        <article><span>2</span><h3>See the $3,495 scope</h3><p>Know what the Standard Complete Home package includes before financing.</p></article>
+        <article><span>2</span><h3>Confirm the system scope</h3><p>Review the recommended equipment and installation requirements before financing.</p></article>
         <article><span>3</span><h3>Prequalify with Hearth</h3><p>Review personalized payment options using a soft credit inquiry with no score impact.</p></article>
       </section>
 
       <section className={styles.cta}>
         <h2>Start with your water report.</h2>
-        <p>Then compare the recommended treatment path, package price, warranty terms, and financing options in one place.</p>
+        <p>Then compare the recommended treatment path, warranty terms, and financing options with our team.</p>
         <div className={styles.actions}>
           <Link className={styles.primary} href="/water-check">Free water check</Link>
           <a className={styles.secondary} href={phoneHref}>Call {phoneDisplay}</a>

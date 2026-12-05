@@ -8,13 +8,21 @@ Keep the existing schedule, email delivery method, recipients, verification requ
 
 Treat `https://www.cvpurewater.com/water-check` as a cornerstone organic-search and conversion asset. The objective is to earn qualified traffic from California homeowners researching local water, help them identify the correct public water system without a signup wall, and convert appropriate visitors into phone calls.
 
+## Owner pricing directive — effective 2026-09-21
+
+- Do not publish package prices, installed prices, comparison prices, or monthly-payment examples anywhere on the public website.
+- Do not pre-populate household size, bathroom count, a system tier, or a quote result.
+- The Water Check may show system guidance only after the visitor actively chooses the household inputs.
+- Financing availability may be mentioned without displaying a system price.
+- This directive supersedes every older SEO, pricing, funnel, and conversion instruction. SEO work must never restore removed pricing or default selections.
+
 ### Mandatory pre-report verification on every run
 
 Before sending the daily report:
 
 1. Confirm the production `/water-check` page returns a successful HTML response.
 2. Confirm the canonical points to `/water-check`, not to a query-string ZIP URL.
-3. Confirm the page still contains the no-signup message, phone number, source caveats, and pricing exclusions.
+3. Confirm the page still contains the no-signup message, phone number, source caveats, no public package prices, and no pre-populated household or system selection.
 4. Run at least one sample public-system lookup through the production API.
 5. Confirm an invalid or non-California ZIP returns a clear controlled error.
 6. Confirm the homepage, desktop navigation, mobile navigation, footer, sitemap, and relevant city/service pages still link to the checker.

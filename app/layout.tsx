@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.cvpurewater.com"),
-  title: "Free Water Report + Installed Prices | Central Valley Pure Water",
+  title: "Free Water Report by ZIP | Central Valley Pure Water",
   description:
-    "Get a free California water report by ZIP, see your likely supplier and public monitoring context, then view the system path, installed price, and financing options—no signup required.",
+    "Get a free California water report by ZIP, see your likely supplier and public monitoring context, and review a practical system path—no signup required.",
   keywords: [
     "free water quality report by ZIP code",
     "water quality by ZIP code California",
@@ -25,11 +25,9 @@ export const metadata: Metadata = {
     "water hardness by ZIP code",
     "water softener Modesto",
     "Central Valley water softener installation",
-    "water softener price installed",
     "reverse osmosis system Modesto",
     "reverse osmosis system installation",
     "whole home water system",
-    "whole house water filter price",
     "water treatment system financing",
     "well water system Central Valley",
     "water softener Stockton",
@@ -54,9 +52,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Free Water Report + Installed Prices | Central Valley Pure Water",
+    title: "Free Water Report by ZIP | Central Valley Pure Water",
     description:
-      "Enter a California ZIP to see the likely supplier, public water-record context, system path, installed price, and financing options without signing up first.",
+      "Enter a California ZIP to see the likely supplier, public water-record context, and a practical system path without signing up first.",
     type: "website",
     locale: "en_US",
     siteName: "Central Valley Pure Water",
@@ -72,9 +70,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Water Report + Installed Prices",
+    title: "Free Water Report by ZIP",
     description:
-      "See your likely supplier, public water-record context, system path, installed price, and financing options by ZIP—no signup required.",
+      "See your likely supplier, public water-record context, and a practical system path by ZIP—no signup required.",
     images: ["/cvpurewater-hero.webp"],
   },
 };

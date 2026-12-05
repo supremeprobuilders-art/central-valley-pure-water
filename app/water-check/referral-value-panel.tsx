@@ -46,7 +46,7 @@ export function ReferralValuePanel({ variant }: ReferralValuePanelProps) {
     <section className={styles.valueSection} aria-labelledby="cvpw-value-heading">
       <div className={styles.valueHeading}>
         <p>COMPARE BEFORE YOU BOOK A SALES APPOINTMENT</p>
-        <h2 id="cvpw-value-heading">A clear package, a clear price, and a financing path you can check yourself.</h2>
+        <h2 id="cvpw-value-heading">A clear system path and financing options you can check yourself.</h2>
         <span>
           Use your water report to understand the starting treatment path, then compare the
           actual scope and written quote with any retailer or water-treatment company you are considering.
@@ -55,9 +55,9 @@ export function ReferralValuePanel({ variant }: ReferralValuePanelProps) {
 
       <div className={styles.valueGrid}>
         <article>
-          <span>UP-FRONT INSTALLED PRICES</span>
-          <strong>From $3,495</strong>
-          <p>Standard $3,495, Standard Plus $3,995, and Dual Tank Full $5,495 with standard installation.</p>
+          <span>SYSTEM GUIDANCE</span>
+          <strong>Matched to the household</strong>
+          <p>Review Standard, Standard Plus, or Dual Tank Full as a starting configuration based on household demand.</p>
         </article>
         <article>
           <span>WHAT IS INCLUDED</span>
@@ -79,10 +79,9 @@ export function ReferralValuePanel({ variant }: ReferralValuePanelProps) {
       <div className={styles.compareRow}>
         <div>
           <span>WHY THIS IS EASIER TO COMPARE</span>
-          <h3>Costco / EcoWater currently sends whole-home shoppers to an in-home consultation for system pricing.</h3>
+          <h3>Compare the recommended equipment, installation scope, warranty terms, and ongoing service.</h3>
           <p>
-            We publish the $3,495 Standard package price before an appointment. Costco and EcoWater products,
-            promotions, warranty terms, and installed pricing can change, so compare current written scopes and quotes.
+            Products, promotions, warranty terms, and installation scope can change, so compare current written proposals.
           </p>
           <a
             href="https://www.costco.com/f/-/ecowater-water-treatment-systems"
@@ -94,7 +93,7 @@ export function ReferralValuePanel({ variant }: ReferralValuePanelProps) {
         </div>
         <aside>
           <span>PAYMENT OPTIONS</span>
-          <strong>See what is available for your $3,495 system.</strong>
+          <strong>See personalized financing options.</strong>
           <p>
             Checking Hearth prequalification options uses a soft credit inquiry with no score impact.
             If you choose to move forward with a lender offer, additional lender steps may include a hard credit inquiry.
