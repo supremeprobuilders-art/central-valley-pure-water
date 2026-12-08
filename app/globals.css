@@ -2135,6 +2135,10 @@ footer h3 {
     font-size: 17px;
   }
 
+  .mobile-call-bar:has(+ .leadconnector-chat chat-widget.hydrated) {
+    right: 90px;
+  }
+
   .mobile-call-bar > span:last-child {
     display: grid;
   }

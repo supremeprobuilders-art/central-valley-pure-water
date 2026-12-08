@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { AffiliatePartners } from "./affiliate-partners";
+import { LeadConnectorChat } from "./leadconnector-chat";
 import { MobileMenu } from "./mobile-menu";
 import { WaterCheckLauncher } from "./water-check/water-check-launcher";
 
@@ -553,6 +554,7 @@ export default function Home() {
         <span aria-hidden="true">☎</span>
         <span><small>Special pricing · Tap to call</small><strong>{phoneDisplay}</strong></span>
       </a>
+      <LeadConnectorChat />
     </main>
   );
 }
