@@ -4,7 +4,6 @@ import Link from "next/link";
 import { AffiliatePartners } from "./affiliate-partners";
 import { LeadConnectorChat } from "./leadconnector-chat";
 import { MobileMenu } from "./mobile-menu";
-import { WaterCheckLauncher } from "./water-check/water-check-launcher";
 
 const phoneDisplay = "(510) 725-5120";
 const phoneHref = "tel:+15107255120";
@@ -281,8 +280,6 @@ export default function Home() {
         </div>
         <Link className="button button-call button-dark" href="/water-check">Check my water by ZIP</Link>
       </section>
-
-      <WaterCheckLauncher />
 
       <section className="section systems-section" id="systems">
         <div className="section-heading centered">

@@ -6,6 +6,7 @@ Last updated: 2026-12-15
 
 - Removed the financing provider name and provider-specific credit-inquiry claims from the public `/financing` and `/partners` page copy while preserving financing availability, lender-controlled terms, the secure application path, `/water-check`, and phone CTAs.
 - Removed unsupported warranty and referral-reward claims from those public pages; referral-code continuity remains intact without promising a reward or outcome.
+- Removed the protected homepage launcher from the homepage render after preview QA showed that it exposed an older provider-specific financing claim and an unverified warranty claim. The protected launcher file and the full `/water-check` experience remain byte-for-byte unchanged; the homepage retains multiple direct links into `/water-check`.
 - Added rendered regression coverage requiring both pages to remain provider-neutral and free of public package prices.
 - Preserved every protected Water Check blob unchanged.
 - Current query-to-page priorities: Modesto water-softener installation → `/services/water-softeners` and `/areas/modesto`; Modesto water report by ZIP → `/water-check` and `/areas/modesto`; Stockton whole-house filtration → `/services/whole-home-water-filtration` and `/areas/stockton`; Tracy reverse-osmosis installation → `/services/reverse-osmosis` and `/areas/tracy`.

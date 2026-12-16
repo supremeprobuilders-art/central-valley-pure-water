@@ -250,7 +250,7 @@ test("keeps public financing pages provider-neutral and price-free", async () =>
   workerUrl.searchParams.set("financing-test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
 
-  for (const route of ["/financing", "/partners"]) {
+  for (const route of ["/", "/financing", "/partners"]) {
     const response = await worker.fetch(
       new Request(`http://localhost${route}`, { headers: { accept: "text/html" } }),
       { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
