@@ -85,6 +85,7 @@ function getServices(page: AreaPage): ServicePage[] {
 }
 
 export function AreaPageView({ page }: { page: AreaPage }) {
+  const waterCheckHref = page.report ? `/water-check?zip=${page.report.zip}` : "/water-check";
   const services = getServices(page);
   const relatedAreas = page.relatedAreas.map((slug) => areaPageBySlug[slug]).filter(Boolean);
 
@@ -105,23 +106,15 @@ export function AreaPageView({ page }: { page: AreaPage }) {
           <h1>{page.title}</h1>
           <p>{page.hero}</p>
           <div className="service-hero-actions">
-            {page.report ? (
-              <Link className="button button-call" href={`/water-check?zip=${page.report.zip}`}><span>Get my free water report</span></Link>
-            ) : (
-              <a className="button button-call" href={phoneHref}><span className="call-icon" aria-hidden="true">☎</span><span>Call for current pricing</span></a>
-            )}
-            {page.report ? (
-              <a className="button button-ghost" href={phoneHref}>Call {phoneDisplay} <span aria-hidden="true">→</span></a>
-            ) : (
-              <Link className="button button-ghost" href="/areas">Compare service areas <span aria-hidden="true">→</span></Link>
-            )}
+            <Link className="button button-call" href={waterCheckHref}><span>Get my free water report</span></Link>
+            <a className="button button-ghost" href={phoneHref}>Call {phoneDisplay} <span aria-hidden="true">→</span></a>
           </div>
-          <small>{page.report ? "Free, no signup, and no sales-representative conversation required before you see the report and system guidance." : "Call to confirm service at your exact address. Equipment depends on the water source, property, goals, and installation conditions."}</small>
+          <small>Free, no signup, and no sales-representative conversation required before you see the report and system guidance.</small>
         </div>
         <aside className="service-hero-panel" aria-label={`${page.city} service highlights`}>
           <span>{page.county}</span>
           <ul>{page.highlights.map((item) => <li key={item}><b aria-hidden="true">✓</b>{item}</li>)}</ul>
-          <Link href={page.report ? `/water-check?zip=${page.report.zip}` : "/call-for-pricing"}>{page.report ? "Start the free ZIP lookup" : "How pricing works"} <span aria-hidden="true">↗</span></Link>
+          <Link href={waterCheckHref}>Start the free ZIP lookup <span aria-hidden="true">↗</span></Link>
         </aside>
       </section>
 
@@ -224,12 +217,8 @@ export function AreaPageView({ page }: { page: AreaPage }) {
       </section>
 
       <section className="service-cta-band">
-        <div><span>{page.report ? `Free ${page.city} Water Report` : `${page.city} service availability`}</span><h2>{page.report ? "Get the report and system guidance before you contact anyone." : "Discuss your property with the local team."}</h2><p>{page.report ? "Enter a ZIP, confirm the likely supplier, review public records, and size the starting system in about two minutes." : "Call with the address, water source, household needs, and the results you want from the system."}</p></div>
-        {page.report ? (
-          <Link href={`/water-check?zip=${page.report.zip}`}><small>No signup required</small><strong>Start free</strong><span>Check {page.city} water by ZIP →</span></Link>
-        ) : (
-          <a href={phoneHref}><small>Tap or click to call</small><strong>{phoneDisplay}</strong><span>Call for pricing →</span></a>
-        )}
+        <div><span>{`Free ${page.city} Water Report`}</span><h2>Get the report and system guidance before you contact anyone.</h2><p>Enter a ZIP, confirm the likely supplier, review public records, and size the starting system in about two minutes.</p></div>
+        <Link href={waterCheckHref}><small>No signup required</small><strong>Start free</strong><span>Check {page.city} water by ZIP →</span></Link>
       </section>
 
       {relatedAreas.length > 0 ? (

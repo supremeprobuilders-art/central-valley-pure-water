@@ -65,6 +65,7 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
     assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
     assert.match(html, new RegExp(`<link[^>]+rel=["']canonical["'][^>]+href=["']https:\\/\\/www\\.cvpurewater\\.com${route.replaceAll("/", "\\/")}["']`, "i"));
     assert.match(html, /tel:\+15107255120/i);
+    assert.match(html, /href=["']\/water-check(?:\?|["'])/i);
     assert.match(html, /href=["']\/financing["']/i);
     assert.match(html, /application\/ld\+json/i);
   }
