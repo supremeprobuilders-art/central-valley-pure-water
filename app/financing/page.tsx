@@ -5,22 +5,14 @@ import styles from "./financing.module.css";
 
 const phoneDisplay = "(510) 725-5120";
 const phoneHref = "tel:+15107255120";
-const hearthApplicationUrl =
-  "https://app.gethearth.com/partners/supreme-pro-builders/motuma/apply";
-
 export const metadata: Metadata = {
   title: "Water System Financing | Central Valley Pure Water",
   description:
-    "Review financing options for a Central Valley Pure Water system. Prequalification uses a soft credit inquiry with no score impact.",
+    "Review financing availability for a Central Valley Pure Water system after the equipment and installation scope are confirmed. Lender terms control.",
   alternates: { canonical: "/financing" },
 };
 
 export default function FinancingPage() {
-  const financingUrl =
-    process.env.NEXT_PUBLIC_HEARTH_FINANCING_URL?.trim() ||
-    hearthApplicationUrl;
-  const calculatorEmbedUrl = process.env.NEXT_PUBLIC_HEARTH_CALCULATOR_EMBED_URL?.trim();
-
   return (
     <main className={styles.page}>
       <header className={styles.header}>
@@ -32,12 +24,12 @@ export default function FinancingPage() {
         <p className={styles.kicker}>FINANCING</p>
         <h1>Explore financing.<br /><em>After your system scope is confirmed.</em></h1>
         <p>
-          Prequalification uses a soft credit inquiry that does not affect your credit score.
-          Your system and installation scope are confirmed separately. Financing is subject to lender approval and terms.
+          Financing is available after your system and installation scope are confirmed.
+          Approval, rates, terms, fees, and payment amounts are controlled by the lender and your application.
         </p>
         <div className={styles.actions}>
-          <a className={styles.primary} href={financingUrl} target="_blank" rel="noopener noreferrer">
-            Check monthly payment options
+          <a className={styles.primary} href="/financing/apply" target="_blank" rel="noopener noreferrer">
+            View financing options
           </a>
           <Link className={styles.secondary} href="/water-check">Check my water first</Link>
         </div>
@@ -48,13 +40,9 @@ export default function FinancingPage() {
           <p className={styles.kicker}>NO GUESSING</p>
           <h2>Personalized options instead of a made-up monthly payment.</h2>
           <p>
-            Hearth prequalification can show personalized payment options without affecting your credit score.
-            A hard credit inquiry may occur only if you decide to move forward with a lender offer.
-            Your actual approval, APR, term, fees, and monthly payment depend on the lender and your application.
+            The secure financing application can show options based on the information you provide.
+            Your actual approval, rate, term, fees, payment amount, and any credit inquiry depend on the lender and your application.
           </p>
-          <a href="https://gethearth.com/product-features-financing/" target="_blank" rel="noopener noreferrer nofollow">
-            How Hearth financing works ↗
-          </a>
         </div>
         <aside>
           <strong>Complete Home System</strong>
@@ -64,7 +52,6 @@ export default function FinancingPage() {
             <li>Kitchen reverse osmosis system</li>
             <li>Kitchen RO faucet</li>
             <li>Standard installation</li>
-            <li>Qualified lifetime warranty · written terms apply</li>
           </ul>
           <small>
             Tax, permits, electrical work, trenching, code upgrades, existing-equipment removal,
@@ -73,45 +60,27 @@ export default function FinancingPage() {
         </aside>
       </section>
 
-      {calculatorEmbedUrl ? (
-        <section className={styles.calculator} aria-labelledby="financing-calculator-title">
-          <p className={styles.kicker}>PAYMENT OPTIONS</p>
-          <h2 id="financing-calculator-title">See financing inside Hearth&apos;s secure experience.</h2>
-          <iframe
-            title="Hearth financing calculator"
-            src={calculatorEmbedUrl}
-            loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
-          />
-          <p className={styles.disclosure}>
-            Hearth prequalification uses a soft credit inquiry with no score impact. If you accept or finalize a lender offer,
-            the lender may perform a hard credit inquiry. Central Valley Pure Water does not guarantee approval, a specific rate,
-            term, fee, or monthly payment. Review all lender disclosures before accepting an offer.
-          </p>
-        </section>
-      ) : (
-        <section className={styles.calculator} aria-labelledby="financing-calculator-title">
-          <p className={styles.kicker}>SECURE HEARTH LINK</p>
-          <h2 id="financing-calculator-title">Check the real options tied to your credit profile.</h2>
-          <p>
-            We use Hearth&apos;s branded prequalification experience instead of estimating a payment ourselves.
-            That keeps the payment options personalized and avoids advertising a rate or payment you may not actually qualify for.
-          </p>
-          <a className={styles.primary} href={financingUrl} target="_blank" rel="noopener noreferrer">
-            Open Hearth prequalification
-          </a>
-        </section>
-      )}
+      <section className={styles.calculator} aria-labelledby="financing-calculator-title">
+        <p className={styles.kicker}>SECURE FINANCING LINK</p>
+        <h2 id="financing-calculator-title">Check the real options tied to your credit profile.</h2>
+        <p>
+          Use the secure application instead of relying on an estimated payment.
+          Lender approval and terms control the options available to you.
+        </p>
+        <a className={styles.primary} href="/financing/apply" target="_blank" rel="noopener noreferrer">
+          Open the financing application
+        </a>
+      </section>
 
       <section className={styles.steps}>
         <article><span>1</span><h3>Check your water</h3><p>See the likely supplier, public monitoring snapshot, and treatment starting point.</p></article>
         <article><span>2</span><h3>Confirm the system scope</h3><p>Review the recommended equipment and installation requirements before financing.</p></article>
-        <article><span>3</span><h3>Prequalify with Hearth</h3><p>Review personalized payment options using a soft credit inquiry with no score impact.</p></article>
+        <article><span>3</span><h3>Review financing options</h3><p>Use the secure application and review the lender&apos;s disclosures before accepting an offer.</p></article>
       </section>
 
       <section className={styles.cta}>
         <h2>Start with your water report.</h2>
-        <p>Then compare the recommended treatment path, warranty terms, and financing options with our team.</p>
+        <p>Then compare the recommended treatment path, final installation scope, and financing options with our team.</p>
         <div className={styles.actions}>
           <Link className={styles.primary} href="/water-check">Free water check</Link>
           <a className={styles.secondary} href={phoneHref}>Call {phoneDisplay}</a>

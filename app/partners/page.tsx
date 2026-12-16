@@ -9,7 +9,7 @@ const phoneHref = "tel:+15107255120";
 export const metadata: Metadata = {
   title: "Referral Partner Program | Central Valley Pure Water",
   description:
-    "Give Central Valley homeowners a trackable Water Check link and QR code. Eligible completed and paid installations can earn the referring partner a $100 digital gift card.",
+    "Give Central Valley homeowners a trackable Water Check link and QR code while preserving referral-code continuity through the report path.",
   alternates: { canonical: "/partners" },
 };
 
@@ -32,28 +32,27 @@ export default function PartnersPage() {
 
       <section className={styles.hero}>
         <p className={styles.kicker}>CV PURE WATER PARTNER NETWORK</p>
-        <h1>Give clients a useful water check.<br /><em>Get $100 when a referral installs.</em></h1>
+        <h1>Give clients a useful water check.<br /><em>Keep the referral connected.</em></h1>
         <p className={styles.lede}>
           Your unique link and QR code send the homeowner straight to their free California Water Check.
           They see the likely supplier, public monitoring snapshot, treatment starting point,
-          qualified lifetime-warranty language, and the financing path. We handle everything after the click.
+          system guidance, and the financing path. We handle everything after the click.
         </p>
         <div className={styles.actions}>
           <Link href="/water-check" className={styles.primary}>See the client Water Check</Link>
           <Link href="/financing" className={styles.secondary}>See the financing page</Link>
         </div>
         <p className={styles.finePrint}>
-          $100 digital gift-card reward applies only to eligible referrals after a completed and paid installation.
-          The homeowner should be told that the referring partner may receive a referral reward if the homeowner purchases.
-          Program terms and applicable employer, brokerage, licensing, tax, and disclosure rules apply.
+          Referral codes identify the source for follow-up and reporting. Participation does not guarantee a purchase,
+          installation, payment, or other outcome. Applicable employer, brokerage, licensing, and disclosure rules still apply.
         </p>
       </section>
 
       <section className={styles.how}>
         <div><strong>01</strong><h2>Share your exact link or QR</h2><p>Example: cvpurewater.com/r/yourcode. The referral code is attached for 30 days.</p></div>
         <div><strong>02</strong><h2>Client checks their water</h2><p>No signup is required to see the public-record Water Check and treatment path.</p></div>
-        <div><strong>03</strong><h2>Client sees system guidance</h2><p>System information, qualified lifetime-warranty language, and financing information are available online.</p></div>
-        <div><strong>04</strong><h2>You get the reward</h2><p>After an eligible referred installation is completed and paid, the $100 digital gift card becomes due.</p></div>
+        <div><strong>03</strong><h2>Client sees system guidance</h2><p>System information and financing availability are presented before any optional contact request.</p></div>
+        <div><strong>04</strong><h2>The referral stays connected</h2><p>Referral-code continuity helps preserve the source through optional follow-up and accepted submissions.</p></div>
       </section>
 
       <section className={styles.audience}>
@@ -70,18 +69,17 @@ export default function PartnersPage() {
           <h2>Water report first. System guidance second.</h2>
           <p>
             The Standard Complete Home configuration can include a whole-home water softener, kitchen reverse osmosis,
-            an RO faucet, and standard installation. Qualified lifetime warranty; written terms, eligibility requirements,
-            exclusions, and covered components control.
+            an RO faucet, and standard installation. Final equipment and installation scope depend on the property,
+            water source, household demand, and site conditions.
           </p>
           <Link href="/water-check" className={styles.primary}>Open the Water Check</Link>
         </div>
         <aside>
-          <span>Hearth financing</span>
-          <strong>Clients can check personalized payment options with a soft pull.</strong>
+          <span>Financing available</span>
+          <strong>Clients can review financing after their system scope is confirmed.</strong>
           <p>
-            Hearth states that prequalification uses a soft credit inquiry with no impact to the credit score.
-            If the homeowner chooses to move forward with a lender offer, additional lender steps may include a hard inquiry.
-            Approval, rates, terms, fees, and monthly payments vary by lender and applicant.
+            Approval, rates, terms, fees, payment amounts, and credit-inquiry methods are controlled by the lender
+            and the homeowner&apos;s application. Central Valley Pure Water does not guarantee a financing outcome.
           </p>
           <Link href="/financing">Open CV Pure Water financing</Link>
         </aside>

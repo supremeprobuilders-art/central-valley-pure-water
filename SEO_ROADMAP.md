@@ -1,6 +1,23 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-09-10
+Last updated: 2026-12-15
+
+## 2026-12-15 bounded sprint — financing-provider neutrality
+
+- Removed the financing provider name and provider-specific credit-inquiry claims from the public `/financing` and `/partners` page copy while preserving financing availability, lender-controlled terms, the secure application path, `/water-check`, and phone CTAs.
+- Removed unsupported warranty and referral-reward claims from those public pages; referral-code continuity remains intact without promising a reward or outcome.
+- Added rendered regression coverage requiring both pages to remain provider-neutral and free of public package prices.
+- Preserved every protected Water Check blob unchanged.
+- Current query-to-page priorities: Modesto water-softener installation → `/services/water-softeners` and `/areas/modesto`; Modesto water report by ZIP → `/water-check` and `/areas/modesto`; Stockton whole-house filtration → `/services/whole-home-water-filtration` and `/areas/stockton`; Tracy reverse-osmosis installation → `/services/reverse-osmosis` and `/areas/tracy`.
+- Live SERP evidence on 2026-12-15 showed the CVPW water-softener page for Modesto installation intent. No connected Search Console or reliable volume source was available, so demand volume and lead outcomes remain unverified.
+- Production publication remains blocked until the exact GitHub commit can be tied to a Vercel deployment and every public page is verified free of prohibited prices and default selections.
+
+### Next priority
+
+1. Restore an exact-SHA Vercel deployment path for GitHub `main`.
+2. Deploy the current protected source only after rechecking every protected blob.
+3. Verify no-price/no-default-selection rules across the homepage, Water Check, financing, partners, and all city pages.
+4. Repair CVPW-only Notion/email routing through the separately authorized protected lead workflow.
 
 ## Owner directive — no public pricing or pre-populated selections (2026-09-21)
 

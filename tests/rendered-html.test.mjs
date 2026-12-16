@@ -245,6 +245,37 @@ test("renders the protected approved Water Check funnel", async () => {
   assert.doesNotMatch(html, /aria-pressed=["']true["']/i);
 });
 
+test("keeps public financing pages provider-neutral and price-free", async () => {
+  const workerUrl = new URL("../dist/server/index.js", import.meta.url);
+  workerUrl.searchParams.set("financing-test", `${process.pid}-${Date.now()}`);
+  const { default: worker } = await import(workerUrl.href);
+
+  for (const route of ["/financing", "/partners"]) {
+    const response = await worker.fetch(
+      new Request(`http://localhost${route}`, { headers: { accept: "text/html" } }),
+      { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+      { waitUntil() {}, passThroughOnException() {} },
+    );
+    const html = await response.text();
+
+    assert.equal(response.status, 200, `${route} should render`);
+    assert.match(html, /href=["']\/water-check["']/i);
+    assert.match(html, /tel:\+15107255120/i);
+    assert.doesNotMatch(html, /Hearth/i);
+    assert.doesNotMatch(html, /lifetime warranty/i);
+    assert.doesNotMatch(html, /\$100|gift card/i);
+    assert.doesNotMatch(html, /\$(?:3,495|3,995|4,995|5,495)/i);
+  }
+
+  const applicationResponse = await worker.fetch(
+    new Request("http://localhost/financing/apply"),
+    { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+    { waitUntil() {}, passThroughOnException() {} },
+  );
+  assert.equal(applicationResponse.status, 307);
+  assert.match(applicationResponse.headers.get("location") ?? "", /^https:\/\/app\.gethearth\.com\//i);
+});
+
 test("validates water-check API inputs before calling upstream sources", async () => {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("water-check-api-test", `${process.pid}-${Date.now()}`);
