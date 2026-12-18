@@ -1,6 +1,21 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-12-15
+Last updated: 2026-12-17
+
+## 2026-12-17 bounded sprint — publish the Merced Water Report path
+
+- Chose deployment completion over adding pages: production was one commit behind GitHub `main`, leaving Merced as the only priority city without a direct `/water-check` entry link.
+- Verified the exact `main` artifact routes every priority city into the free Water Report, keeps financing and phone paths visible, and preserves the protected `/water-check` files and visible markers.
+- Re-ran a clean dependency install, lint, seven rendered/integration tests, and the production build. No package or dependency files changed.
+- Current SERP evidence (2026-12-17) continues to show commercial competition for Modesto water-softener installation and Stockton whole-house filtration. California's public CCR directory and Safe to Drink guidance support provider-first report intent. No connected Search Console or reliable volume tool was available, so search volume and Google click outcomes are not claimed.
+- Measurement remains incomplete: the live tracker records page views, heartbeats, phone/email/text clicks, and form starts, but not accepted submissions, funnel steps, validation categories, financing clicks, or distinct Gemini/Grok/Copilot attribution. The shared collector database is not accessible in this workspace, so no traffic totals are reported.
+- Durable lead storage is reachable and contains 15 submissions through 2026-12-08, but all 15 still show pending Notion and email delivery. Repair remains outside SEO authority because the lead route is protected.
+
+### Next priority
+
+1. Repair the protected CVPW-only Notion/email lead-routing workflow under separate owner authorization.
+2. Obtain authorized read access to the shared traffic collector, then validate accepted-submission and funnel-event support before changing the tracker.
+3. Use connected Search Console query/page data to choose the next city-service conversion improvement; do not add pages from estimated volume.
 
 ## 2026-12-15 bounded sprint — financing-provider neutrality
 
@@ -12,7 +27,7 @@ Last updated: 2026-12-15
 - Preserved every protected Water Check blob unchanged.
 - Current query-to-page priorities: Modesto water-softener installation → `/services/water-softeners` and `/areas/modesto`; Modesto water report by ZIP → `/water-check` and `/areas/modesto`; Stockton whole-house filtration → `/services/whole-home-water-filtration` and `/areas/stockton`; Tracy reverse-osmosis installation → `/services/reverse-osmosis` and `/areas/tracy`.
 - Live SERP evidence on 2026-12-15 showed the CVPW water-softener page for Modesto installation intent. No connected Search Console or reliable volume source was available, so demand volume and lead outcomes remain unverified.
-- Production publication remains blocked until the exact GitHub commit can be tied to a Vercel deployment and every public page is verified free of prohibited prices and default selections.
+- The exact-SHA deployment path was restored on 2026-12-15; the remaining city-link commit was selected for production release in the 2026-12-17 sprint.
 
 ### Next priority
 
