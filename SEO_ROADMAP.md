@@ -1,6 +1,21 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-12-17
+Last updated: 2026-12-22
+
+## 2026-12-22 bounded sprint — connect service intent to the Water Report
+
+- Audited the five highest-intent service pages and found that each exposed phone and financing paths but none linked to the primary `/water-check` funnel.
+- Added a prominent free Water Report action, provider-first public-record disclosure, ZIP-lookup callout, and persistent navigation/footer link across the shared service-page experience. Phone and financing paths remain available.
+- Added rendered regression coverage for the water-softener, whole-home filtration, reverse-osmosis, well-water, and city-water pages, including canonical, schema, call, financing, no-price, and provider-neutral checks.
+- Current query-to-page priorities: Modesto water-softener installation → `/services/water-softeners` and `/areas/modesto`; Stockton whole-house filtration → `/services/whole-home-water-filtration` and `/areas/stockton`; Tracy reverse-osmosis installation → `/services/reverse-osmosis` and `/areas/tracy`; water quality by ZIP and city water report → `/water-check` plus the eight city pages.
+- Live SERP samples and official public-water sources support the selected report and buyer-intent themes, but no connected Search Console or reliable volume tool was available. Search volume, clicks, and ranking changes are not claimed.
+- Protected Water Check files and lead endpoints were not changed. Traffic measurement remains limited until authorized shared-collector access is available.
+
+### Next priority
+
+1. Repair the protected CVPW-only Notion/email lead-routing workflow under separate owner authorization.
+2. Obtain authorized read access to the shared traffic collector, then validate accepted-submission and funnel-event support before changing the tracker.
+3. Use connected Search Console query/page and lead-outcome data to select the next city-service improvement.
 
 ## 2026-12-17 bounded sprint — publish the Merced Water Report path
 

@@ -203,6 +203,39 @@ test("renders the service-area hub and static city pages with SEO signals", asyn
   assert.doesNotMatch(elkGroveHtml, /Free Modesto Water Report/i);
 });
 
+test("routes high-intent service pages into the free Water Report", async () => {
+  const workerUrl = new URL("../dist/server/index.js", import.meta.url);
+  workerUrl.searchParams.set("service-funnel-test", `${process.pid}-${Date.now()}`);
+  const { default: worker } = await import(workerUrl.href);
+  const routes = [
+    "/services/water-softeners",
+    "/services/whole-home-water-filtration",
+    "/services/reverse-osmosis",
+    "/services/well-water-treatment",
+    "/services/city-water-systems",
+  ];
+
+  for (const route of routes) {
+    const response = await worker.fetch(
+      new Request(`http://localhost${route}`, { headers: { accept: "text/html" } }),
+      { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+      { waitUntil() {}, passThroughOnException() {} },
+    );
+    const html = await response.text();
+
+    assert.equal(response.status, 200, `${route} should render`);
+    assert.match(html, new RegExp(`<link[^>]+rel=["']canonical["'][^>]+href=["']https:\\/\\/www\\.cvpurewater\\.com${route.replaceAll("/", "\\/")}["']`, "i"));
+    assert.match(html, /Get my free Water Report/i);
+    assert.match(html, /href=["']\/water-check["']/i);
+    assert.match(html, /href=["']\/financing["']/i);
+    assert.match(html, /tel:\+15107255120/i);
+    assert.match(html, /application\/ld\+json/i);
+    assert.match(html, /not a laboratory test of your tap/i);
+    assert.doesNotMatch(html, /\$(?:3,495|3,995|4,995|5,495)/i);
+    assert.doesNotMatch(html, /Hearth/i);
+  }
+});
+
 
 test("renders the protected approved Water Check funnel", async () => {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);

@@ -26,6 +26,7 @@ export function ServiceHeader() {
       <header className="site-header service-header">
         <Link className="brand" href="/" aria-label="Central Valley Pure Water home"><BrandMark /></Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
+          <Link href="/water-check">Free water check</Link>
           <Link href="/services">Services</Link>
           <Link href="/#how-it-works">How it works</Link>
           <Link href="/areas">Service areas</Link>
@@ -36,6 +37,7 @@ export function ServiceHeader() {
         <details className="service-mobile-menu">
           <summary aria-label="Open navigation"><span /><span /><span /></summary>
           <nav aria-label="Mobile navigation">
+            <Link href="/water-check">Free water check</Link>
             <Link href="/services">Services</Link>
             <Link href="/#how-it-works">How it works</Link>
             <Link href="/areas">Service areas</Link>
@@ -56,7 +58,7 @@ export function ServiceFooter() {
         <div className="footer-main">
           <div className="footer-brand"><BrandMark inverse /><p>Water softening, reverse osmosis, and whole-home water solutions for California&apos;s Central Valley.</p><a href={phoneHref}>{phoneDisplay}</a></div>
           <div><h3>Services</h3>{servicePages.slice(0, 4).map((item) => <Link href={pageHref(item.slug)} key={item.slug}>{item.shortTitle}</Link>)}</div>
-          <div><h3>More</h3><Link href="/areas">Service areas</Link><Link href="/financing">Financing</Link><Link href="/services/well-water-treatment">Well water treatment</Link><Link href="/services/commercial-water-treatment">Commercial treatment</Link><Link href="/#affiliates">Affiliate partners</Link><Link href="/call-for-pricing">Call for pricing</Link></div>
+          <div><h3>More</h3><Link href="/water-check">Free water check</Link><Link href="/areas">Service areas</Link><Link href="/financing">Financing</Link><Link href="/services/well-water-treatment">Well water treatment</Link><Link href="/services/commercial-water-treatment">Commercial treatment</Link><Link href="/#affiliates">Affiliate partners</Link><Link href="/call-for-pricing">Call for pricing</Link></div>
           <div><h3>Visit</h3><p>1620 N Carpenter Rd<br />Suite A5<br />Modesto, CA 95351</p><small>Office &amp; warehouse<br />Appointment only</small><p className="footer-hours">Mon–Fri · 8 AM–6 PM</p></div>
         </div>
         <div className="footer-bottom"><p>© 2026 Central Valley Pure Water LLC. All rights reserved.</p><p>Special pricing subject to system selection and installation conditions.</p></div>
@@ -150,15 +152,15 @@ export function ServicePageView({ page }: { page: ServicePage }) {
           <h1>{page.title}</h1>
           <p>{page.hero}</p>
           <div className="service-hero-actions">
-            <a className="button button-call" href={phoneHref}><span className="call-icon" aria-hidden="true">☎</span><span>Call for current pricing</span></a>
-            <Link className="button button-ghost" href="/services">Compare services <span aria-hidden="true">→</span></Link>
+            <Link className="button button-call" href="/water-check"><span>Get my free Water Report</span></Link>
+            <a className="button button-ghost" href={phoneHref}><span className="call-icon" aria-hidden="true">☎</span><span>Call {phoneDisplay}</span></a>
           </div>
-          <small>System selection and pricing depend on the property, water source, goals, and installation conditions.</small>
+          <small>The report uses public utility records as a starting point, not a laboratory test of your tap. Provider confirmation, current source review, property details, and model-specific performance control the final recommendation.</small>
         </div>
         <aside className="service-hero-panel" aria-label="Service highlights">
           <span>What to expect</span>
           <ul>{page.highlights.map((item) => <li key={item}><b aria-hidden="true">✓</b>{item}</li>)}</ul>
-          <Link href="/call-for-pricing">How pricing works <span aria-hidden="true">↗</span></Link>
+          <Link href="/water-check">Start the free ZIP lookup <span aria-hidden="true">↗</span></Link>
         </aside>
       </section>
 
@@ -195,8 +197,8 @@ export function ServicePageView({ page }: { page: ServicePage }) {
       </section>
 
       <section className="service-cta-band">
-        <div><span>Talk with a local team</span><h2>Get a recommendation for your property.</h2><p>Call with your water source, location, and the concerns you want to discuss.</p></div>
-        <a href={phoneHref}><small>Tap or click to call</small><strong>{phoneDisplay}</strong><span>Call for pricing →</span></a>
+        <div><span>Free Water Report</span><h2>See the likely supplier and system path first.</h2><p>Enter a California city or ZIP to review public-record context and system guidance before optional contact.</p></div>
+        <Link href="/water-check"><small>No signup required</small><strong>Start free</strong><span>Check my water by ZIP →</span></Link>
       </section>
 
       <section className="service-related service-content-section">
