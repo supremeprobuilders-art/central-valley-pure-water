@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: "https://www.cvpurewater.com/services",
-      lastModified: coreUpdated,
+      lastModified: new Date("2026-12-24"),
       changeFrequency: "monthly",
       priority: 0.9,
     },

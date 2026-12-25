@@ -6,7 +6,7 @@ import { ServiceFooter, ServiceHeader } from "./service-page-view";
 
 export const metadata: Metadata = {
   title: "Water Treatment Services | Central Valley Pure Water",
-  description: "Compare water softeners, whole-home filtration, reverse osmosis, city-water, well-water, and commercial treatment services for California's Central Valley.",
+  description: "Compare water softeners, whole-home filtration, and reverse osmosis in California's Central Valley. Start with a free ZIP-based Water Report or call about a private well.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Water Treatment Services | Central Valley Pure Water",
@@ -58,10 +58,10 @@ export default function ServicesPage() {
       <section className="service-index-hero">
         <p className="eyebrow light-eyebrow"><span /> Central Valley water treatment</p>
         <h1>Start with the service that matches your water and property.</h1>
-        <p>Softening, filtration, and reverse osmosis solve different problems. Compare the pathways below, then call for a recommendation and current pricing tied to your installation.</p>
+        <p>Seeing scale or spots, comparing drinking-water options, or replacing an existing system? If you’re on public water, start with a free Water Report by ZIP to find your likely supplier and review public monitoring records. No signup or sales call is required to view the report.</p>
         <div className="service-hero-actions">
-          <a className="button button-call" href="tel:+15107255120"><span className="call-icon" aria-hidden="true">☎</span><span>Call (510) 725-5120</span></a>
-          <Link className="button button-ghost" href="/call-for-pricing">How pricing works <span aria-hidden="true">→</span></Link>
+          <Link className="button button-call" href="/water-check">Get my free Water Report</Link>
+          <a className="button button-ghost" href="tel:+15107255120"><span className="call-icon" aria-hidden="true">☎</span><span>Call (510) 725-5120</span></a>
         </div>
       </section>
 
@@ -69,7 +69,7 @@ export default function ServicesPage() {
         <div className="service-section-heading">
           <p className="eyebrow eyebrow-centered"><span /> Core services</p>
           <h2>Choose a clear starting point</h2>
-          <p>Each page explains what the service is for, what shapes the recommendation, and what to have ready when you call.</p>
+          <p>Start with softening if scale is the main concern, whole-home filtration if a specific issue affects several taps, or reverse osmosis if you’re comparing options for one drinking-water faucet.</p>
         </div>
         <div className="service-index-grid">
           {servicePages.map((service, index) => (
@@ -86,16 +86,16 @@ export default function ServicesPage() {
       </section>
 
       <section className="service-cta-band">
-        <div><span>Not sure where to begin?</span><h2>Tell us what you notice at the property.</h2><p>We will separate hardness, filtration, drinking-water, city-water, well-water, and commercial needs before discussing equipment.</p></div>
-        <Link href="/call-for-pricing"><small>See the quote process</small><strong>Call for pricing</strong><span>Review pricing factors →</span></Link>
+        <div><span>After you compare system options</span><h2>Financing is available.</h2><p>Confirm the equipment and installation scope first. Approval and terms are set by the lender.</p></div>
+        <Link href="/financing"><small>Available for eligible applicants</small><strong>Explore financing</strong><span>See how it works</span></Link>
       </section>
 
       <section className="service-principles service-content-section">
         <div className="service-section-heading"><p className="eyebrow"><span /> How recommendations are made</p><h2>Useful information before equipment</h2></div>
         <div className="service-decision-grid">
-          <article><span>01</span><h3>Water source</h3><p>City water and private wells follow different assessment paths. Commercial use adds its own demand and operating requirements.</p></article>
+          <article><span>01</span><h3>Water source</h3><p>A public utility report is not a laboratory test of your tap and does not describe a private well. For a private well, start with <Link href="/services/well-water-treatment">property-specific well-water guidance</Link> and appropriate current testing.</p></article>
           <article><span>02</span><h3>Treatment goal</h3><p>Hardness, whole-home filtration, and dedicated drinking water should be discussed as distinct objectives.</p></article>
-          <article><span>03</span><h3>Installation conditions</h3><p>Plumbing access, drainage, power, cabinet space, equipment clearance, and unusual site work affect the final scope.</p></article>
+          <article><span>03</span><h3>Installation conditions</h3><p>Provider confirmation, current source review, property details, and model-specific performance control the final recommendation. <Link href="/call-for-pricing">See what goes into a quote.</Link></p></article>
         </div>
       </section>
 

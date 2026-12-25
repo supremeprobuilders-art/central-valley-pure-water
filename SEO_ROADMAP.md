@@ -1,6 +1,21 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-12-22
+Last updated: 2026-12-24
+
+## 2026-12-24 bounded sprint — connect the Services hub to the Water Report
+
+- The Services hub hero sent visitors to a call or quote explainer, despite the detail pages already routing to the report. Make the free ZIP-based report the hub’s main action, keep click-to-call, distinguish well water from utility records, and give financing a visible next step without public prices. Update only the hub’s sitemap timestamp.
+- Verified that the [City of Turlock’s 2025 CCR](https://www.cityofturlock.org/_pdf/files/CCR_2025.pdf) is available for CA5010019; the existing Turlock page and a protected rendered test still say the 2025 report is unavailable. Preserve the test this sprint. Coordinate a separately approved, source-backed page and expectation update.
+- Qualitative search spot-checks: official provider pages compete for Stockton ZIP/CCR questions; local installer results and a homeowner discussion surfaced for Elk Grove softener installation/replacement. These are intent/competition signals, not estimates of volume, ranking lift or AI citations. No Search Console data was available.
+
+| Priority | Market and query intent | Existing destination | Outcome to verify |
+| --- | --- | --- | --- |
+| 1 | All eight markets: water quality by ZIP, city CCR, hard water | `/areas/{city}` → `/water-check`; Turlock source refresh queued | Report completed before optional contact |
+| 2 | Modesto / Elk Grove: softener installation or replacement | `/services/water-softeners` and respective city guide | Qualified inquiry or call |
+| 3 | Stockton: whole-house filter; Tracy: RO installation; Turlock / Merced: private well planning | Relevant city and existing service page | Confirmed public supplier or private-well next step |
+| 4 | Central Valley: compare systems or research financing, including Manteca and Sacramento | `/services` → `/water-check` or `/financing` | Report start or financing click |
+
+- Primary bottleneck remains lead delivery: 15 durable records from Aug 23 through Dec 7 Pacific, all marked pending for Notion and email. Treat submitted records, Notion delivery and qualified organic inquiries separately. Shared collector returned project-not-found, so no event change, receipt testing, or traffic claims. Next: verify the CVPW-only destination and repair routing in the separately authorized workflow; restore collector access before changing instrumentation.
 
 ## 2026-12-22 bounded sprint — connect service intent to the Water Report
 
