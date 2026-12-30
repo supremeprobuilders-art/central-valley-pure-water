@@ -1,6 +1,23 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-12-24
+Last updated: 2026-12-29
+
+## 2026-12-29 bounded sprint — verify ZIP matching and lead capture before expansion
+
+- On the live Vercel deployment matching GitHub main `70420f57d60a1367cf3dff47632b7a4892d7a947`, five of eight sampled launch ZIPs returned a public-water supplier and records at the ZIP step: Modesto, Stockton, Tracy, Turlock, and Sacramento.
+- Manteca 95337 and Elk Grove 95624 required an address; with municipal/district public-address fixtures they returned CA3910005 (9 records) and CA3410008 (5 records). Address verification itself is not a defect and should remain where needed.
+- Merced 95340 asks for an address, but both Merced City Hall and the county Main Library geocoded as point addresses and still returned HTTP 200, zero providers and the private-well path. The direct Sites response for the library matched Vercel’s: no mapped active community boundary at the point. Verify the actual suppliers with the utility, then inspect the live Sites service-area geometry, coverage and no-match handling for CA2410009. Do not assign a utility by ZIP or treat a missing polygon as proof of a private well. Add public-address fixtures under the separately authorized repair. City-name search is not supported by the protected ZIP input.
+- The 15 durable Water Check records (Aug 23–Dec 7 Pacific) still have pending Notion and email statuses. A Notion-only QA entry is not evidence of website delivery. No lead was submitted or replayed. Shared collector Sites metadata returned project-not-found; the private monitor returned 401. Client source matched production; no tracker change, collector receipts, QA totals, or conversion claims.
+- Search sample: the Water Check, service-area hub and Merced page surfaced in public search results (the Merced snapshot still referenced removed pricing language; live HTML did not). Official CCR sources surfaced for Merced and Manteca. A commercial sample showed Modesto repair/installation and Central Valley treatment competition, not search volume or verified AI citations.
+
+| Priority | Query and market | Existing destination | Outcome to verify |
+| --- | --- | --- | --- |
+| 1 | Water quality by ZIP / city CCR: Merced, Manteca, Elk Grove | Local guide → `/water-check`; direct utility link when confirming service | Resolve supplier, review report, then confirm durable lead delivery |
+| 2 | ZIP report / hard water: Modesto, Stockton, Tracy, Turlock, Sacramento | Matching city guide → `/water-check` | Public report and actively chosen household sizing |
+| 3 | Softener installation or replacement (Modesto/Elk Grove), whole-house filtration (Stockton), RO (Tracy), well-water criteria (Turlock/Merced) | Existing local and service pages | Qualified call or inquiry |
+| 4 | Financing after system comparison, all eight markets | `/services` or local guide → `/financing` | Verified financing clicks; never infer approval |
+
+- No site release recommended while the protected matching/delivery issues and analytics access are outstanding. Keep the existing Turlock CCR correction queued. Preserve all protection and no-price/no-default checks.
 
 ## 2026-12-24 bounded sprint — connect the Services hub to the Water Report
 
