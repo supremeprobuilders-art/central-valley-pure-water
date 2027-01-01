@@ -1,6 +1,39 @@
 # Central Valley Pure Water SEO Roadmap
 
-Last updated: 2026-12-24
+Last updated: 2026-12-31
+
+## 2026-12-31 bounded sprint — strengthen the Merced repair evidence
+
+- Rechecked both public 95340 fixtures against the [State Water Board boundary layer](https://gispublic.waterboards.ca.gov/portalserver/rest/services/Drinking_Water/California_Drinking_Water_System_Area_Boundaries/FeatureServer/0): one intersecting jurisdictional record for **CA2410009, City of Merced**, at each point. Both Vercel and the connected Sites backend returned zero providers and `privateWellPath: true` after the exact-address step. A boundary is not billing confirmation; a no-match is not proof of a private well.
+- The [2025 CCR certification packet](https://ear.waterboards.ca.gov/Home/ViewCCR?PwsID=CA2410009&Year=2025&isCert=true) independently lists the Civic Center and Main Library as report distribution sites and includes an English report attachment. Distribution does not establish the supplier at an address. The City-hosted report URLs returned 403 to the audit client; do not call them broken for all visitors. Use the [State system record](https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3051&tinwsys_st_code=CA&wsnumber=CA2410009) as an additional verification source.
+- Main `70420f5` still matched READY production. Homepage, Water Check, Services, Financing, Partners, all eight city pages, sitemap and robots passed public HTML checks. Clean install, lint, build and eight tests passed; protected blobs and product-image references unchanged. No public release, test lead, instrumentation change, or customer replay.
+- Sites still showed 15 saved records (Aug 23–Dec 7 Pacific), all pending Notion and email; warehouse/collector access remained unverified (collector project not found; private monitor returned 401). No lead or visitor conversion measurement claimed.
+
+| Priority | Search intent and market | Existing destination | Outcome to verify |
+| --- | --- | --- | --- |
+| 1 | Merced CCR / water supplier by ZIP; Manteca and Elk Grove report lookup | Local city guide → `/water-check` with provider confirmation | Correct public supplier or explicitly unverified source |
+| 2 | Modesto, Stockton, Tracy, Turlock and Sacramento ZIP report / hard water | Existing city guide → `/water-check` | Report read before optional contact |
+| 3 | Sacramento/Elk Grove or Modesto softener installation or replacement; Stockton whole-house filtration; Tracy RO; Turlock/Merced private well | Existing city guide and relevant service page | Qualified call or acknowledged inquiry |
+| 4 | Water treatment financing, all eight markets | Existing city/service page → `/financing` | Financing click; never infer application or approval |
+
+- Public results surfaced the Merced guide and the official CCR notice; regional service providers surfaced for the conversational Sacramento/Elk Grove equipment query. The older Merced search snapshot still referenced removed price language; production HTML did not show it. These are qualitative results, not search volumes, rankings, or verified AI citations. Next: keep launch expansion on hold while the authorized repair validates backend geometry and no-match handling and reconciles durable lead delivery. Keep this documentation in draft PR #10.
+
+## 2026-12-29 bounded sprint — verify ZIP matching and lead capture before expansion
+
+- On the live Vercel deployment matching GitHub main `70420f57d60a1367cf3dff47632b7a4892d7a947`, five of eight sampled launch ZIPs returned a public-water supplier and records at the ZIP step: Modesto, Stockton, Tracy, Turlock, and Sacramento.
+- Manteca 95337 and Elk Grove 95624 required an address; with municipal/district public-address fixtures they returned CA3910005 (9 records) and CA3410008 (5 records). Address verification itself is not a defect and should remain where needed.
+- Merced 95340 asks for an address, but both Merced City Hall and the county Main Library geocoded as point addresses and still returned HTTP 200, zero providers and the private-well path. The direct Sites response for the library matched Vercel’s: no mapped active community boundary at the point. Verify the actual suppliers with the utility, then inspect the live Sites service-area geometry, coverage and no-match handling for CA2410009. Do not assign a utility by ZIP or treat a missing polygon as proof of a private well. Add public-address fixtures under the separately authorized repair. City-name search is not supported by the protected ZIP input.
+- The 15 durable Water Check records (Aug 23–Dec 7 Pacific) still have pending Notion and email statuses. A Notion-only QA entry is not evidence of website delivery. No lead was submitted or replayed. Shared collector Sites metadata returned project-not-found; the private monitor returned 401. Client source matched production; no tracker change, collector receipts, QA totals, or conversion claims.
+- Search sample: the Water Check, service-area hub and Merced page surfaced in public search results (the Merced snapshot still referenced removed pricing language; live HTML did not). Official CCR sources surfaced for Merced and Manteca. A commercial sample showed Modesto repair/installation and Central Valley treatment competition, not search volume or verified AI citations.
+
+| Priority | Query and market | Existing destination | Outcome to verify |
+| --- | --- | --- | --- |
+| 1 | Water quality by ZIP / city CCR: Merced, Manteca, Elk Grove | Local guide → `/water-check`; direct utility link when confirming service | Resolve supplier, review report, then confirm durable lead delivery |
+| 2 | ZIP report / hard water: Modesto, Stockton, Tracy, Turlock, Sacramento | Matching city guide → `/water-check` | Public report and actively chosen household sizing |
+| 3 | Softener installation or replacement (Modesto/Elk Grove), whole-house filtration (Stockton), RO (Tracy), well-water criteria (Turlock/Merced) | Existing local and service pages | Qualified call or inquiry |
+| 4 | Financing after system comparison, all eight markets | `/services` or local guide → `/financing` | Verified financing clicks; never infer approval |
+
+- No site release recommended while the protected matching/delivery issues and analytics access are outstanding. Keep the existing Turlock CCR correction queued. Preserve all protection and no-price/no-default checks.
 
 ## 2026-12-24 bounded sprint — connect the Services hub to the Water Report
 
